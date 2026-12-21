@@ -15,6 +15,14 @@ the latest log entry identifies the current resume boundary.
 
 ## Dream Tech mastery on the SNES diagnostic
 
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/1201afae-1179-4f9c-a786-7a1aa3c87241" width="384" alt="Schala stands below Crono and Marle as the battle message reads ‘Schala learns Dreamfall!’">
+  <img src="https://github.com/user-attachments/assets/232e9048-7470-46de-bd59-3a89afaf06af" width="384" alt="Schala’s Tech menu after reloading, with Dreamfall selected as the eighth spell and 20 MP displayed">
+</p>
+
+*Schala learns Dreamfall in battle. After an in-game save at the End of Time
+and a fresh load, her Tech menu still lists all eight spells.*
+
 Schala learned Silk Veil, Dream Mist, Reverie and Dreamfall in four separate
 battle tests. Each started one TP short. All four unlocks survived an in-game
 save and fresh load. A second win after mastery kept her at 1,401 TP without
