@@ -13,6 +13,11 @@ for pinned inputs, progress and unresolved CPU read warnings. Resume with a
 Dreamfall cast from the mastered save. Check targeting, MP and battle cleanup
 before testing the other three casts. The public download below is unchanged.
 
+The [verified repository checkpoint](https://github.com/CodaLilitari/project-epoch/commit/6577f309cb4be5c2be74a1d94e845f62a8424f8e)
+is also on [GitLab](https://gitlab.com/codalilitari/project-epoch/-/commit/6577f309cb4be5c2be74a1d94e845f62a8424f8e).
+The [portfolio](https://richard-pemberton-research.darkahn.chatgpt.site/projects/project-epoch/index.html)
+presents project milestones separately from the downloadable build.
+
 ## October 20 development download and correspondence checkpoint
 
 Andrei accepted the corrected in-game portrait/status view and requested a
@@ -43,7 +48,7 @@ replaying the completed publication or historical proof chain. The Tech-tab
 name, small save-card portrait, wider party/save lifecycle support, caster
 balance, equipment, Techs and story progression remain open.
 
-## October 20 current: numeric stats, portrait and HP-color correction pass
+## October 20 preview build, numeric stats, portrait and HP-color correction pass
 
 Final screenshot inspection of retained v1 exposed another display issue:
 HP 608/969 was red despite all ten saved status bytes being zero. The older

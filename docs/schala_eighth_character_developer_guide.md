@@ -3,7 +3,7 @@
 Status: active engineering guide  
 Selected eighth character: Schala  
 Target logical playable ID: `$07`  
-Last updated: 2026-10-03
+Last updated: 2026-12-10
 
 Start with [CURRENT_HANDOFF.md](CURRENT_HANDOFF.md). For chronological
 handoff, read [DEVELOPER_LOG.md](DEVELOPER_LOG.md). For
@@ -16,7 +16,39 @@ a genuine eighth playable character. Update it whenever a ROM fact is proved,
 an architectural decision changes, a builder emits a new artifact, or an
 emulator checkpoint is completed.
 
-The project is not yet at the point where logical PC `$07` may be activated.
+## Current diagnostic status, December 10
+
+Schala now occupies logical PC `$07` on selected diagnostic routes. She keeps a
+separate record. The original seven characters retain their own records, and
+slot offset `$0430` still belongs to the original Tech data. Epoch keeps its
+own name. See [MAP-015](DATA_MAPPING_CORRECTIONS.md#map-015--pc07-activation-in-diagnostics)
+for the change in evidence since the October 3 design notes.
+
+| Build or test | What the evidence covers |
+| --- | --- |
+| [Native party selection](schala_party_selection_milestone_2026_10_15.md) | Removing and reselecting Schala with reserve paging and Gaspar retained. |
+| [October 20 preview](epoch_development_release_2026_10_20.md) | The public inspection package predates the Dream Tech learning work. Its Tech tab can display Epoch's name for Schala. |
+| [Private p2 mastery tests](pc07_dream_mastery_v1.md) | Four separate thresholds, controller-driven wins, in-game saves and fresh loads. The final menu offered eight Techs. A further win left Schala at 1,401 TP. |
+
+### Next test
+
+Start from the saved Dreamfall result identified by the final case in the
+[nine-session report](../references/pc07_dream_mastery_v1.json). Select the
+eighth Tech in battle. Record target choice, actual MP change against the
+listed 20 MP, the effect and return to control. Recheck the original Tech
+block and vehicle name. Menu selection alone cannot establish any of those
+casting results.
+
+### Reading the earlier design notes
+
+The entries below retain their original diagnostic and design context. Their
+references to the current gate or next action describe that earlier phase.
+Use the [handoff](CURRENT_HANDOFF.md) for active work. Production approval
+and a full playthrough remain open.
+
+## October 3 foundation and activation boundary
+
+At that stage, the project had yet to activate logical PC `$07`.
 The supported-slot clone, original Schala packet smoke, and canonical
 vanilla-NPC provider replay have now exposed the principal seven-character
 assumptions without claiming PC `$07`. The translated event `$11C` consumer
@@ -42,7 +74,7 @@ sidecar behavior, complete Schala's field palette/frame adapters, and
 implement the selected record, command, item, and recruitment boundaries. A
 booting ROM or a visually plausible sprite is not sufficient evidence.
 
-## Latest integration update: transport, preflight and bounded preemption
+## Earlier integration update: transport, preflight and bounded preemption
 
 The current gate remains `BA-NATIVE-INTEGRATION-DESIGN`. These completed
 proofs have separate scopes and should be reused:

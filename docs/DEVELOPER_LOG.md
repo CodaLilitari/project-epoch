@@ -2700,3 +2700,13 @@ Six report and verifier tests and nine runtime staging tests passed.
 This checkpoint adds tests and evidence only. Next, cast Dreamfall after
 reload and check targeting, cost, effect and cleanup. The development
 download remains unchanged.
+
+## 2026-12-10 | Publication and guide correction
+
+The [GitHub](https://github.com/CodaLilitari/project-epoch/commit/6577f309cb4be5c2be74a1d94e845f62a8424f8e)
+and [GitLab](https://gitlab.com/codalilitari/project-epoch/-/commit/6577f309cb4be5c2be74a1d94e845f62a8424f8e)
+main branches both reached `6577f30`. Anonymous fetches returned the same
+9,626-byte JSON report with the SHA-256 recorded above. The developer guide
+now distinguishes the October preview from the p2 diagnostic and identifies
+the next casting test. [MAP-015](DATA_MAPPING_CORRECTIONS.md#map-015--pc07-activation-in-diagnostics)
+supersedes the old activation status. No game code or release artifact changed.

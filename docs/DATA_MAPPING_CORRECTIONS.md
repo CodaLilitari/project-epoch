@@ -43,6 +43,7 @@ runtime trace.
 | MAP-012 | 2026-10-13 | Project input interpretation corrected; pinned local label misleading | Remapped held confirm versus fresh-press input |
 | MAP-013 | 2026-10-13 | Project observer address calculation corrected | CPU SRAM-window index versus physical SRAM offset |
 | MAP-014 | 2026-10-17 | Project world-map graphics annotation corrected | Auxiliary sprite tiles versus palette bytes and palette stride versus copy length |
+| MAP-015 | 2026-12-10 | Historical activation gate superseded | Playable ID 07, original Tech storage and Epoch naming |
 
 ## MAP-014 — world-map auxiliary tiles are graphics, and palette copies are eight colors
 
@@ -585,3 +586,21 @@ collector and suffix must retain the same ABI, phase, owner, SRAM type/size,
 initial-byte equality and identity guards. Only a new native observation can
 establish that the corrected preview check passes. No full route, normal
 save or cold-load result is accepted by this diagnosis.
+
+## MAP-015 — PC07 activation in diagnostics
+
+**Recorded December 10, 2026.** Logical playable identity and saved Tech
+storage. The [October 3 guide as retained at 6577f30](https://github.com/CodaLilitari/project-epoch/blob/6577f309cb4be5c2be74a1d94e845f62a8424f8e/docs/schala_eighth_character_developer_guide.md#L16-L19)
+still described PC `$07` activation as a future gate. Later diagnostic evidence
+supersedes that status. The original caution about saved data still applies.
+
+**Verified-runtime.** The [party test](schala_party_selection_milestone_2026_10_15.md)
+established removal and reselection. On p2 the [mastery tests](pc07_dream_mastery_v1.md)
+verified party IDs `00 01 07` through battle and reload. The
+[verifier](../tools/pc07_mastery.py) compares the saved PC07 sidecar with
+the loaded record and checks the original slot's entire `$0430–$047F`
+range and six Epoch name bytes. All four cases passed.
+
+Keep the logical character, saved Tech storage and vehicle name separate.
+Continue from the saved Dreamfall case. No production allocation or other
+party position is established by these observations.

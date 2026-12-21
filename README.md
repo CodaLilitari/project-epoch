@@ -40,7 +40,7 @@ The downloadable BPS requires the exact clean, unheadered US Rev 0 source ROM;
 no ROM is distributed. The separately authorized Mesen states are demonstration
 checkpoints, not a completed native save system, and remain outside source Git.
 
-Current field/battle evidence is bounded primarily to Schala in the third
+In the October 20 preview, most field and battle tests put Schala in the third
 active position. Other scenes/positions, recruitment, full progression,
 caster balance, equipment, new Techs and broader save lifecycle coverage remain
 unfinished. The Tech tab still has a PC07/Epoch-name alias, and the small
@@ -534,7 +534,7 @@ pass and 22 skip under explicit optional/private/runtime dependency gates; all
 and
 [`docs/pc7_battle_progression_boundary_audit.md`](docs/pc7_battle_progression_boundary_audit.md).
 
-## Current direction
+## Historical direction before native PC07 testing
 
 The supported-slot Magus-over-Lucca diagnostic is complete enough to expose
 the major seven-character assumptions and its unsafe runtime experiment has
@@ -618,7 +618,7 @@ complete SRAM through 3,599 idle frames, then cold-loads Save #63 while the
 sidecar, vanilla slots, metadata, Epoch, and protected compatibility bytes
 remain exact.
 
-## Current v1 outputs
+## Historical v1 outputs
 
 - Static-only IPS SHA-256:
   `20fcbd08b954311cb948bbcfc0a90eb3bbb6cc46ad00524c0add8ac0e9ecc0d7`
@@ -1044,7 +1044,7 @@ Read `AGENTS.md` before changing patch code. In particular:
 - do not infer free space from zero bytes;
 - do not commit ROMs, saves, emulator states, or raw traces.
 
-The provisional runtime patch overwrites Lucca's live WRAM record. Although
+The retired Magus-over-Lucca runtime patch overwrites Lucca's live WRAM record. Although
 the builder never edits an SRM, saving in-game afterward may persist the cloned
 record. Its tech-state writes also map structurally to save-slot `$0432/$0439`
 inside the conventionally labeled `$0430` region. Use only a disposable save
