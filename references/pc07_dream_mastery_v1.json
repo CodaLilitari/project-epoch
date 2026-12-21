@@ -1,0 +1,243 @@
+{
+  "cases": [
+    {
+      "before_tp": 249,
+      "earn": {
+        "award_tp": 2,
+        "commit_poll": 10540,
+        "end_poll": 10548,
+        "extra_reads_over_common": [],
+        "input_sha256": "613f4321fe3051a916e2dc7f47e288aa0243d40d637d5d80f2f4989c488a3cd7",
+        "message_poll": 7471,
+        "output_sha256": "28be4c3b7ad2059352abe4151e6aaec30a67e0d986542f9a359cbab913d436f9",
+        "post_tp": 251,
+        "queued_ids": [
+          132
+        ],
+        "receipt_sha256": "d3da5328ada63192d4ff8c9aa64a7334649cce2ca11bcd2db854d177991c6b1d",
+        "reward_poll": 7393,
+        "screenshot_sha256": "7a0d0bbdf26aa2358458a2953ea8d4b800cfe244ffa8be25a95111bd3b76699f",
+        "trace_sha256": "db46acd28ad9633ad059a7f2cb436307015ebb61765ab2c84fa8cbbb04661742",
+        "uninitialized_reads": 29
+      },
+      "learned": 5,
+      "mask": 248,
+      "mastered": false,
+      "reload_menu": {
+        "end_poll": 3580,
+        "extra_reads_over_common": [],
+        "input_sha256": "28be4c3b7ad2059352abe4151e6aaec30a67e0d986542f9a359cbab913d436f9",
+        "mp": [
+          8,
+          8,
+          8,
+          8,
+          8
+        ],
+        "output_sha256": "28be4c3b7ad2059352abe4151e6aaec30a67e0d986542f9a359cbab913d436f9",
+        "receipt_sha256": "7ce590d7aea9a076f66c06a817a4cc25387779a3cb56b9648208f0ac82e56322",
+        "screenshot_sha256": "f0dc62df9a776c9fa28546ba781225def40959fd18c885605b0e8a197e5c8a7b",
+        "trace_sha256": "d9457d3bfb0080994fe373ee82bb5e310a2e94b48af11c513e98744233c84a66",
+        "uninitialized_reads": 29
+      },
+      "remaining_tp": 249,
+      "saved_tp": 251,
+      "tech": "Silk Veil",
+      "threshold": 250
+    },
+    {
+      "before_tp": 499,
+      "earn": {
+        "award_tp": 2,
+        "commit_poll": 10541,
+        "end_poll": 10549,
+        "extra_reads_over_common": [
+          "$00051B",
+          "$00051C",
+          "$00051E"
+        ],
+        "input_sha256": "0e3c11adac5f0435d881a3fe630a99b707f5c0943d4abaa87810a3dea3fbec47",
+        "message_poll": 7471,
+        "output_sha256": "b104a4ad56e38357689f2b297bed1a6880e7ceb63b11a795e32e4cbccf943e24",
+        "post_tp": 501,
+        "queued_ids": [
+          133
+        ],
+        "receipt_sha256": "2a000c8ebc2cd0bf7a260dd5c0dfa3fc62786f663507625d351555a116ebad20",
+        "reward_poll": 7393,
+        "screenshot_sha256": "99c4a6553129cac3b9f8ad8b69e696e5110bfc9ec1bafb4ca16eeffe777a36aa",
+        "trace_sha256": "25ef6cf8db14da1ddb3e7ef3d518d1a72741bfcbc72c9e9bea17204393314ce8",
+        "uninitialized_reads": 32
+      },
+      "learned": 6,
+      "mask": 252,
+      "mastered": false,
+      "reload_menu": {
+        "end_poll": 3650,
+        "extra_reads_over_common": [],
+        "input_sha256": "b104a4ad56e38357689f2b297bed1a6880e7ceb63b11a795e32e4cbccf943e24",
+        "mp": [
+          8,
+          8,
+          8,
+          8,
+          8,
+          10
+        ],
+        "output_sha256": "b104a4ad56e38357689f2b297bed1a6880e7ceb63b11a795e32e4cbccf943e24",
+        "receipt_sha256": "9bf6b9c8831248013f82c1524f09ed54427c6ded6b48cd0b12985218531371ca",
+        "screenshot_sha256": "d1da536f92739453db2a161488893cd5e1a8733f7f628242ef7f09740413a324",
+        "trace_sha256": "f1bf4ee104e981ee4d0e2e94a19b52ed14983dff3617a12e0418063dc04142cc",
+        "uninitialized_reads": 29
+      },
+      "remaining_tp": 399,
+      "saved_tp": 501,
+      "tech": "Dream Mist",
+      "threshold": 500
+    },
+    {
+      "before_tp": 899,
+      "earn": {
+        "award_tp": 2,
+        "commit_poll": 10540,
+        "end_poll": 10548,
+        "extra_reads_over_common": [],
+        "input_sha256": "629a5215511185ffbfa160b51ff75eb3de1bfd042a4e2963495e09382afabdad",
+        "message_poll": 7471,
+        "output_sha256": "7e638b9294aa65f42a0a6e60d3fec74633f6828c16fcadcac21a8044f831b744",
+        "post_tp": 901,
+        "queued_ids": [
+          134
+        ],
+        "receipt_sha256": "ceb5b4d350b31192795dbc7b1a87f79b3fb4d2056036f7746c1e29ad91bb5138",
+        "reward_poll": 7393,
+        "screenshot_sha256": "05e58728493edd78dd92b595110b933a59fe05c65a33b9d00c1811f68d47612b",
+        "trace_sha256": "4ccaf8cf3b742acacc517b817b492a77eb0e688b85e5df60b6c7d3295167d3fe",
+        "uninitialized_reads": 29
+      },
+      "learned": 7,
+      "mask": 254,
+      "mastered": false,
+      "reload_menu": {
+        "end_poll": 3720,
+        "extra_reads_over_common": [],
+        "input_sha256": "7e638b9294aa65f42a0a6e60d3fec74633f6828c16fcadcac21a8044f831b744",
+        "mp": [
+          8,
+          8,
+          8,
+          8,
+          8,
+          10,
+          15
+        ],
+        "output_sha256": "7e638b9294aa65f42a0a6e60d3fec74633f6828c16fcadcac21a8044f831b744",
+        "receipt_sha256": "d288faf717359c6aab99dcf8b481030209b0bc6cd44c4e4328956e08d66632cf",
+        "screenshot_sha256": "4a49c8249b76194d462faa9f2187e0fabdf4faba111f62f876dbf7adb4912b8f",
+        "trace_sha256": "fb1b4ca3df5cf8be22925c9387527dbd938789d2ea09ebafb5fe85085a8ed2fd",
+        "uninitialized_reads": 29
+      },
+      "remaining_tp": 499,
+      "saved_tp": 901,
+      "tech": "Reverie",
+      "threshold": 900
+    },
+    {
+      "before_tp": 1399,
+      "earn": {
+        "award_tp": 2,
+        "commit_poll": 10540,
+        "end_poll": 10548,
+        "extra_reads_over_common": [],
+        "input_sha256": "13c7259cb5ffee2a292d5fae120faa7929dd7a798d6d48d7b9095c77a688fb53",
+        "message_poll": 7471,
+        "output_sha256": "babe2f1e0131d3aee4cd578ea896cca84c0be3ba51ad70ab6342f7aae73d70a3",
+        "post_tp": 1401,
+        "queued_ids": [
+          135
+        ],
+        "receipt_sha256": "7dc21cda2a01fda97ad094127500119069a22a55a8e77871ced4528274a096b4",
+        "reward_poll": 7393,
+        "screenshot_sha256": "1bf15e19ae02039f9759e24d66286128250097844899d8cc2990c67fdeee6d99",
+        "trace_sha256": "66fa8fa2f5ff30ac6238df345d4243e56f6e4e2d40dcff820e4368b827d6e433",
+        "uninitialized_reads": 29
+      },
+      "learned": 8,
+      "mask": 255,
+      "mastered": true,
+      "reload_menu": {
+        "end_poll": 3790,
+        "extra_reads_over_common": [],
+        "input_sha256": "babe2f1e0131d3aee4cd578ea896cca84c0be3ba51ad70ab6342f7aae73d70a3",
+        "mp": [
+          8,
+          8,
+          8,
+          8,
+          8,
+          10,
+          15,
+          20
+        ],
+        "output_sha256": "babe2f1e0131d3aee4cd578ea896cca84c0be3ba51ad70ab6342f7aae73d70a3",
+        "receipt_sha256": "454223cd620756675e1a8c79e8733d99da4d9b535b6d897533553c42065ec76b",
+        "screenshot_sha256": "e93691a949997102dc5782165ae51ba21116646e3ee6f6aa0e8d9dbb149621e3",
+        "trace_sha256": "f347db2998b5ecc3c6e1f9d9dd6f558d14f8f61104464d2aa19fbb157a3ab833",
+        "uninitialized_reads": 29
+      },
+      "remaining_tp": 0,
+      "repeat_win": {
+        "award_tp": 2,
+        "end_poll": 5922,
+        "extra_reads_over_common": [
+          "$7E0575"
+        ],
+        "input_sha256": "babe2f1e0131d3aee4cd578ea896cca84c0be3ba51ad70ab6342f7aae73d70a3",
+        "output_sha256": "babe2f1e0131d3aee4cd578ea896cca84c0be3ba51ad70ab6342f7aae73d70a3",
+        "post_tp": 1401,
+        "queued_ids": [],
+        "receipt_sha256": "ceaba5425d93b34eb04a629e980b0505c2ce919b96ef30fcd333de5c6c3d1570",
+        "reward_poll": 5829,
+        "trace_sha256": "f606d86944c6975c0cebe23b90efae70fd46bbd347b4ed9277e143961c9fc2f9",
+        "uninitialized_reads": 30
+      },
+      "saved_tp": 1401,
+      "tech": "Dreamfall",
+      "threshold": 1400
+    }
+  ],
+  "common_reads_sha256": "ff583ec8e7d14e79ef173b122d838d8b76d4eac03d150082aee0522c6fcab263",
+  "common_uninitialized_reads": 29,
+  "earn_pad_sha256": "0b4b9414441bcb4b4b023e7e56896e646b62f5c7798902458cbd0529230d5845",
+  "evidence_level": "verified-runtime",
+  "limits": "No continuous grind, casting, vehicle travel or release compatibility tested.",
+  "mesen_version": "2.1.1",
+  "p2_sha256": "9ae413f65c657aec1c1b0a18f72dc9849c873cbed712f904d5d25d9907b7f8ab",
+  "payload_sha256": {
+    "Mesen.exe": "d2eb03c2590c648bf329f127ebcfefd70130e7690a9e2ccdba8616faea1fe96b",
+    "MesenCore.dll": "65f69a7bdb25c35fdca77c9c73e71ef3e8ec233380204d94cfc0179933048c74",
+    "MesenNesDB.txt": "cff835b8a3d5b07d9d111382da6c49ccae150cdbaa9a0e49e15aa381af471307",
+    "libHarfBuzzSharp.dll": "eb76238c9e8e41d44b5a5b18167c4c5b39ca5db4277af5dbe92d730f0fc14a7d",
+    "libSkiaSharp.dll": "9a0d95e8caaa852c70d085af6a40a744242172ad9ea3fd6bc7599875a8a1dbcd"
+  },
+  "preserved": [
+    "original 80-byte Tech block",
+    "nine roster bytes",
+    "six Epoch name bytes",
+    "seven original character records except expected XP",
+    "other save slots"
+  ],
+  "reproduce": "docs/pc07_dream_mastery_v1.md",
+  "schema": "pc07_dream_mastery_v1",
+  "scope": "Four separate prepared batteries. Controller input with memory feedback. Save, fresh process, menu selection. One unsaved repeat victory at mastery.",
+  "seed_sha256": "123d8577bb5b55189bf033e6d7fba81f888a45480e5aeb615b320405be6f0b3e",
+  "settings_sha256": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356",
+  "source_sha256": {
+    "epoch_mesen_runtime.py": "ebe53c36092f092292800e5c07a147438446d8d8d7f41ec89dc19dffeaf0629b",
+    "inspect_ct_srm.py": "29ac0d38cb314410fbe2d6021cc8181bda82a49f0d75d7adf8080b04776f6e67",
+    "pc07_mastery.lua": "3d93fbbcba715319b04723e2c8cf8fba6961470e1a4934e65db2fa410bde6d6c",
+    "pc07_mastery.py": "7708a978b02464e444124ac166a7285923402ce166135f37e246f12be59aedbc",
+    "schala_sidecar.py": "b0b90239cc933c731ad8b5364a8115afa3b4a2f4ac2eaae4fd2323c0bdb0e0ef",
+    "schala_sidecar_v2.py": "d9d359261610137bc52c1ed99404fed8265f645f7b39860979881884fef58c24"
+  }
+}

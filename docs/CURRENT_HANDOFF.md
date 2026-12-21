@@ -1,5 +1,18 @@
 # Project Epoch current handoff
 
+## Dream Tech mastery on p2
+
+**Verified-runtime.** [Schala learned her final four Dream Techs](pc07_dream_mastery_v1.md)
+from separate two-TP victories. Each prepared save started one point short.
+Four in-game saves survived fresh loads. After Dreamfall, an additional
+victory left her at 1,401 TP with no duplicate unlock. The original Tech
+block, roster and Wings name survived all four saves.
+
+See the [nine-session report](../references/pc07_dream_mastery_v1.json)
+for pinned inputs, progress and unresolved CPU read warnings. Resume with a
+Dreamfall cast from the mastered save. Check targeting, MP and battle cleanup
+before testing the other three casts. The public download below is unchanged.
+
 ## October 20 development download and correspondence checkpoint
 
 Andrei accepted the corrected in-game portrait/status view and requested a

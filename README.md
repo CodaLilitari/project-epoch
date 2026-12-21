@@ -13,6 +13,15 @@ and the [current developer guide](docs/schala_eighth_character_developer_guide.m
 Historical checkpoints preserve the bytes and evidence available when made;
 the latest log entry identifies the current resume boundary.
 
+## Dream Tech mastery on the SNES diagnostic
+
+Schala learned Silk Veil, Dream Mist, Reverie and Dreamfall in four separate
+battle tests. Each started one TP short. All four unlocks survived an in-game
+save and fresh load. A second win after mastery kept her at 1,401 TP without
+a duplicate unlock. [Results and test procedure](docs/pc07_dream_mastery_v1.md)
+and [machine-readable evidence](references/pc07_dream_mastery_v1.json)
+cover the private p2 build. The download below is unchanged.
+
 ## Development preview — 2026-10-20
 
 **In development — not yet truly playable.** This is an experimental inspection

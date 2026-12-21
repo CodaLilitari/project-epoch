@@ -2682,3 +2682,21 @@ retail-locked casting/running comparison before expanding the set or proposing
 separate PC07 packing/binding. The bounded continuation closes with the native
 world-map and selected flying-Epoch roundtrip proofs preserved. No new Git push
 or portfolio deployment occurred. Historical validation chains were not replayed.
+
+## 2026-12-10 | Schala reaches Dream Tech mastery on the p2 diagnostic
+
+**Verified-runtime** in nine isolated Windows Mesen 2.1.1 sessions.
+Four independent near-threshold starts reached Silk Veil, Dream Mist,
+Reverie and Dreamfall by victory. In-game saves and fresh Continue loads
+preserved the earned progression and the original Tech and Epoch name data.
+The eighth unlock left 1,401 TP. A second victory kept that total and
+queued no repeat message. All nine sessions shared one set of Mesen
+payloads. The [test procedure](pc07_dream_mastery_v1.md) records the
+remaining CPU read warnings and evidence limits.
+
+The [report](../references/pc07_dream_mastery_v1.json) has SHA-256
+`ab67b2569b0b04ab973f0d7b68ef451af6c38002b830a7791e6ad0354e2a70d8`.
+Six report and verifier tests and nine runtime staging tests passed.
+This checkpoint adds tests and evidence only. Next, cast Dreamfall after
+reload and check targeting, cost, effect and cleanup. The development
+download remains unchanged.
