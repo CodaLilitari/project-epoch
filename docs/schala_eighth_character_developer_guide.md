@@ -32,14 +32,15 @@ for the change in evidence since the October 3 design notes.
 | [Private p2 cast tests](pc07_dream_casts_v1.md) | Silk Veil, Dream Mist, Reverie and Dreamfall cast after fresh loads, including three in one battle, 19 and 20 MP, and a save followed by a reload. |
 | [Private g1 level-up tests](pc07_level_up_v1.md) | Schala levels up with her own growth row and caster stats, alone and with the party, at a growth bracket, at level 99, and through a save and fresh load. |
 | [Private h1 healing tests](pc07_party_heal_v1.md) | The healing light at the End of Time restores all eight characters. Shelters already did. |
+| [Private v1 victory tests](pc07_victory_v1.md) | Schala turns and brings her hands together when a battle is won, and repeats the gesture when she is picked on the exchange screen. |
 
 ### Next test
 
-Give PC07 a victory. The engine plays animation `$0A` at the end of a battle:
-eight frame numbers and eight durations, with a table per facing. Hers repeats
-the idle frame. Bind a spin and a signature pose, then win a battle from each
-facing and check the party exchange menu, which reuses entry `$0B` when a
-character is picked.
+Name PC07 in the Item and equipment panels, which call her Wings. `$C28839`
+fills the name buffer at `$9AE0` from `$2C23 + 6 × ID`, and the panel text at
+`$FFC82B` prints five letters and a space. Print all six letters for ID 7,
+leave the vehicle name at `$2C4D` alone, and recheck every screen that draws
+the panel.
 
 ### Reading the earlier design notes
 

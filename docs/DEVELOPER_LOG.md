@@ -2768,3 +2768,22 @@ record. Small patches now share one guarded builder and contract.
 
 The project moved to `D:\CHRONO TRIGGER`. All 96,430 files were read back and matched the
 SHA-256 of their originals, and h1 rebuilt byte for byte from the new location.
+
+## 2026-12-22 | Schala has a victory pose on v1
+
+**Verified-runtime** in eight isolated Mesen 2.1.1 sessions on Linux x64, by Red (Claude).
+Andrei noticed she had no victory. The October art round never asked for one. Hands to heart was
+Andrei's choice from three trials recorded in real battles, with the curtsy kept as an alternate.
+See the [test page](pc07_victory_v1.md).
+
+v1 changes 337 bytes of h1 and adds one new frame. The engine plays her seven steps on schedule
+beside Crono and Marle, and all 388 pixels of the held pose match the drawing. She repeats the
+gesture on the party exchange screen when she is picked. The curtsy builds from the same parent
+as `victory_curtsy`.
+
+The [report](../references/pc07_victory_v1.json) has SHA-256
+`f8069ae8f13cdc5a5ebc641def9430c9044289f654f23e4e9bc701618688251b`.
+Seven new offline tests passed. New runtime tests can share `tools/pc07_session.py`.
+
+The old project folders on `C:` and `E:` were retired. Every file was compared with `D:` byte
+for byte immediately before it was removed.

@@ -47,6 +47,10 @@ run the same code.
 [Healing results](docs/pc07_party_heal_v1.md) and
 [evidence](references/pc07_party_heal_v1.json).
 
+When a battle is won she now turns, brings her hands together and closes her eyes, instead
+of standing still. [Victory results](docs/pc07_victory_v1.md) and
+[evidence](references/pc07_victory_v1.json).
+
 ## Development preview — 2026-10-20
 
 **In development — not yet truly playable.** This is an experimental inspection

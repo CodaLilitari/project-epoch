@@ -609,11 +609,13 @@ is verified for four independent prepared starts, and
 [all four of those Techs cast](docs/pc07_dream_casts_v1.md) after fresh loads.
 [PC07 levels up](docs/pc07_level_up_v1.md) on g1, a guarded private derivative of p2 with
 only her growth numbers installed, and [healing events restore her](docs/pc07_party_heal_v1.md)
-on h1. The next step is her victory pose. Use the [current handoff](docs/CURRENT_HANDOFF.md) and
+on h1. [She has a victory pose](docs/pc07_victory_v1.md) on v1. The next step is the Item and
+equipment panels, which call her Wings. Use the [current handoff](docs/CURRENT_HANDOFF.md) and
 the [mastery](references/pc07_dream_mastery_v1.json),
 [cast](references/pc07_dream_casts_v1.json),
-[level-up](references/pc07_level_up_v1.json) and
-[healing](references/pc07_party_heal_v1.json) reports. This evidence does not
+[level-up](references/pc07_level_up_v1.json),
+[healing](references/pc07_party_heal_v1.json) and
+[victory](references/pc07_victory_v1.json) reports. This evidence does not
 promote a production hook, change the public download or authorize a ROM
 write. The earlier design gates below retain their historical scope.
 

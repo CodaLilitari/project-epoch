@@ -21,7 +21,7 @@ def build(patch, name):
                       and diff["complete_diff_coverage"] is True, "both shared audits before emission")
         contract.need(not guard.APPROVED_PRODUCTION_ALLOCATIONS and not guard.APPROVED_PRODUCTION_HOOKS,
                       "production stays closed")
-        inputs = INPUTS+(f"tools/pc07_patch_{patch}_v1.py",)+images["patch"].inputs
+        inputs = INPUTS+(f"tools/pc07_patch_{patch}_v1.py",)+images["patch"].inputs+images["patch"].private
         receipt = dict(schema=contract.SCHEMA, emitted=True, manifest=manifest, source=manifest["source"],
                        target=manifest["target"], current_shared_intent=intent, current_shared_diff=diff,
                        assembler=images["assembler"],

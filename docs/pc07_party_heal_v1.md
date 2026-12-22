@@ -77,4 +77,4 @@ and exact replacements. The [contract](../tools/pc07_patch_contract_v1.py) pins 
 - One of the 37 commands was triggered in the game, and no inn was visited.
 - Schala stood in the third party position. The code does not depend on it.
 - The Item page's left panel calls her Wings and leaves out her small sprite, like the
-  equipment page. That is the next fix.
+  equipment page.

@@ -1,7 +1,31 @@
 # Project Epoch current handoff
 
 The project moved to `D:\CHRONO TRIGGER` on 2026-12-22. The old `C:` and `E:` halves are joined
-there in one checkout with `private/` beside it.
+there in one checkout with `private/` beside it. The old copies were removed, each file only after
+it matched `D:` byte for byte.
+
+## Victory on v1
+
+**Verified-runtime.** [Schala has a victory pose](pc07_victory_v1.md): one turn, then hands
+together with her eyes closed. Andrei chose it. v1 changes 337 bytes of h1. She also makes the
+gesture on the party exchange screen when she is picked. See the
+[report](../references/pc07_victory_v1.json).
+
+v1 is `private/test_runs/pc07_victory_v1/diagnostic.sfc`, SHA-256
+`4dd69e7f9e94b085c12261b75cbadd9feeb9fcbbde3706126ec7099cfdf937a7`. Build on v1 from here. A
+curtsy is kept as the alternate patch `victory_curtsy`, built from the same parent.
+
+**Next, in rough order:**
+
+- The left panel of the Item and equipment pages, which calls her Wings. The name buffer at
+  `$9AE0` is filled from `$2C23 + 6 × ID` by `$C28839`, and the panel text at `$FFC82B` prints
+  five letters of it and then a space.
+- Her small sprite, which the Item page leaves out.
+- Reserve XP. The scan at `$C1F9EB` stops before character 7.
+- The save card, which lists only Crono and Marle.
+- Reverie's circle, which opens around Schala even when the erased enemy stands outside it.
+
+New runtime tests can use `tools/pc07_session.py` to play and recheck a session.
 
 ## Healing on h1
 
@@ -11,25 +35,8 @@ full, with a g1 control and a Shelter alongside. See the
 [report](../references/pc07_party_heal_v1.json).
 
 h1 is `private/test_runs/pc07_party_heal_h1/diagnostic.sfc`, SHA-256
-`0acf40514f9170629611c05d8f3322be28e0b79ecf3964fb8f7bc10daf389fcd`. Build on h1 from here.
-Small patches now share one builder, `tools/build_pc07_patch_v1.py`.
-
-**Next, in rough order:**
-
-- A victory pose. The engine plays animation `$0A` for each fighter: eight frame numbers per
-  facing and eight shared durations. Hers repeats the idle frame. Lucca, Robo, Ayla and Magus
-  turn through the four facings and then hold a signature pose. Crono, Marle and Frog put their
-  weapons away first. Three private trials for her, on h1, won a real battle each: hands to
-  heart, a raised hand and a curtsy. Andrei is choosing. Everything is in
-  `private/research/victory_v1/`. Shops and the party exchange play the second half of the same
-  entry, so check those with the chosen build.
-- The left panel of the Item and equipment pages, which calls her Wings. The name buffer at
-  `$9AE0` is filled from `$2C23 + 6 × ID` by `$C28839`, and the panel text at `$FFC82B` prints
-  five letters of it and then a space.
-- Her small sprite, which the Item page leaves out.
-- Reserve XP. The scan at `$C1F9EB` stops before character 7.
-- The save card, which lists only Crono and Marle.
-- Reverie's circle, which opens around Schala even when the erased enemy stands outside it.
+`0acf40514f9170629611c05d8f3322be28e0b79ecf3964fb8f7bc10daf389fcd`. It is v1's parent. Small
+patches now share one builder, `tools/build_pc07_patch_v1.py`.
 
 ## Level-ups on g1
 

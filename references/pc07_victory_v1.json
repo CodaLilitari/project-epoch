@@ -1,0 +1,208 @@
+{
+  "animation": {
+    "durations": [
+      8,
+      8,
+      8,
+      8,
+      8,
+      14,
+      20,
+      0
+    ],
+    "frames": [
+      1,
+      3,
+      0,
+      2,
+      1,
+      30,
+      35,
+      255
+    ]
+  },
+  "battery_sha256": "babe2f1e0131d3aee4cd578ea896cca84c0be3ba51ad70ab6342f7aae73d70a3",
+  "cases": {
+    "control": {
+      "rom": "h1",
+      "runs": {
+        "ones": {
+          "receipt_sha256": "20152c5d9f632ee684d5a597648a6c9731438d13ae2741fdb5c617959dfe60aa",
+          "uninitialized_reads": 30
+        },
+        "zeros": {
+          "receipt_sha256": "36c9c57545877cf09f0ccc8529dbabd574cfd122fc7d1a6544393da011812d92",
+          "uninitialized_reads": 30
+        }
+      }
+    },
+    "picked": {
+      "rom": "v1",
+      "runs": {
+        "ones": {
+          "durations": [
+            8,
+            14,
+            20
+          ],
+          "frames": [
+            1,
+            30,
+            35
+          ],
+          "receipt_sha256": "b722721e9d6c942f33a891ed33701352a0a6e08417aa7cccbc315efcc5041647",
+          "repeats": 4,
+          "uninitialized_reads": 29
+        },
+        "zeros": {
+          "durations": [
+            8,
+            14,
+            20
+          ],
+          "frames": [
+            1,
+            30,
+            35
+          ],
+          "receipt_sha256": "972bb5e0b0e92d0e832ea2be7cb1554b7cf7243fee54136a23f99899493e706d",
+          "repeats": 4,
+          "uninitialized_reads": 29
+        }
+      }
+    },
+    "picked_control": {
+      "rom": "h1",
+      "runs": {
+        "ones": {
+          "receipt_sha256": "5b9b9e4ee99f5844d6a3880f36cda25246a77380532fde3d9e2cf336a6e4a168",
+          "uninitialized_reads": 29
+        },
+        "zeros": {
+          "receipt_sha256": "a91a00ba8a2783dfd841d437048d7e526bbd6d650f1b13b699ee31ef65941fd9",
+          "uninitialized_reads": 29
+        }
+      }
+    },
+    "win": {
+      "rom": "v1",
+      "runs": {
+        "ones": {
+          "facing": 0,
+          "poses": [
+            [
+              9,
+              0,
+              1
+            ],
+            [
+              17,
+              1,
+              3
+            ],
+            [
+              25,
+              2,
+              0
+            ],
+            [
+              33,
+              3,
+              2
+            ],
+            [
+              41,
+              4,
+              1
+            ],
+            [
+              49,
+              5,
+              30
+            ],
+            [
+              63,
+              6,
+              35
+            ]
+          ],
+          "receipt_sha256": "dfde0f1cee50a7cf11bb8c8863aa872a4e19696407e546981fa00b686c5166c8",
+          "scene_frames": 67,
+          "uninitialized_reads": 30
+        },
+        "zeros": {
+          "facing": 0,
+          "poses": [
+            [
+              9,
+              0,
+              1
+            ],
+            [
+              17,
+              1,
+              3
+            ],
+            [
+              25,
+              2,
+              0
+            ],
+            [
+              33,
+              3,
+              2
+            ],
+            [
+              41,
+              4,
+              1
+            ],
+            [
+              49,
+              5,
+              30
+            ],
+            [
+              63,
+              6,
+              35
+            ]
+          ],
+          "receipt_sha256": "924986c044f01e917f24cee9c9835f37b2c819d95de1c1e0324c5fc9953414d6",
+          "scene_frames": 67,
+          "uninitialized_reads": 30
+        }
+      }
+    }
+  },
+  "emulator_sha256": {
+    "Mesen": "ae43f1438282aaaff90a009aa8ada648bc5d631b070656285d7de9cbff513b41"
+  },
+  "evidence_level": "verified-runtime",
+  "limits": "One facing in battle. The tables for all four facings hold the same eight bytes. No shop visited.",
+  "mesen_version": "2.1.1",
+  "prepared_sha256": "b54bc4db8ee40facaa31a9aa6147e1bf1344f9e882fc60ed053f9f7547312fdf",
+  "reproduce": "docs/pc07_victory_v1.md",
+  "roms": {
+    "h1": "0acf40514f9170629611c05d8f3322be28e0b79ecf3964fb8f7bc10daf389fcd",
+    "v1": "4dd69e7f9e94b085c12261b75cbadd9feeb9fcbbde3706126ec7099cfdf937a7"
+  },
+  "schema": "pc07_victory_v1",
+  "scope": "One won battle and one pick on the exchange screen, each beside the build without the pose, from fresh emulator processes and repeated with power-on RAM filled with $00 and with $FF.",
+  "source_sha256": {
+    "epoch_mesen_runtime.py": "ebe53c36092f092292800e5c07a147438446d8d8d7f41ec89dc19dffeaf0629b",
+    "pc07_dream_cast.lua": "5d1e88819db68ff8864985e364159edc014c4ed0a2f662b078c27aedc2bd0dca",
+    "pc07_dream_cast.py": "34a28bd177edda79d100beb022c226de87ab3f0ee6cca7dd655496f449857810",
+    "pc07_level_up.py": "75c0081d0f3c762efb8b8123cd7f5221f53e3cb934c1aff17db74c57cb4a0c04",
+    "pc07_mastery.py": "7708a978b02464e444124ac166a7285923402ce166135f37e246f12be59aedbc",
+    "pc07_party_heal.py": "4b20dcb38210f8b91d7a87d86a75bd981b9b18952b390eebf11a3589aed42b07",
+    "pc07_patch_victory_v1.py": "3aaf8300f847be9930eb788de29ef10ccbe29bef190d2c1695c4a532453e185e",
+    "pc07_session.py": "7468c1b6c25eda4a7734e459dbe7a0e6fca030874d86c7f7266b99259fb548a8",
+    "pc07_victory.lua": "d9561002aadc44e20713eae8f19f86b3c8075ea2e750bad952d5b969c02abe9c",
+    "pc07_victory.py": "53bc4910170f0dfabe2079d257c92b17194521ae825ba47f41ba563129f1bccf",
+    "schala_progression.py": "e867d2d427d29ecd4fcc55734cd725dd5c05a4c650d40158d7e5dc379026d0d9",
+    "schala_sidecar.py": "b0b90239cc933c731ad8b5364a8115afa3b4a2f4ac2eaae4fd2323c0bdb0e0ef",
+    "schala_sidecar_v2.py": "d9d359261610137bc52c1ed99404fed8265f645f7b39860979881884fef58c24"
+  }
+}
