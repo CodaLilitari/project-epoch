@@ -1424,6 +1424,18 @@ def audit_pc07_growth_v1_images(manifest, source, target):
     return audit_images(manifest, source, target)
 
 
+def validate_pc07_patch_v1_manifest(manifest):
+    """Small private PC07 patches, each on its pinned parent."""
+    from pc07_patch_contract_v1 import validate_manifest
+    return validate_manifest(manifest)
+
+
+def audit_pc07_patch_v1_images(manifest, source, target):
+    """Exact replacements and named allocations with complete coverage."""
+    from pc07_patch_contract_v1 import audit_images
+    return audit_images(manifest, source, target)
+
+
 def validate_epoch_development_bps_export_v1_manifest(manifest):
     """Export one pinned diagnostic snapshot; no new image or production grant."""
     from epoch_development_bps_export_contract_v1 import validate_manifest

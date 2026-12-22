@@ -1,5 +1,33 @@
 # Project Epoch current handoff
 
+The project moved to `D:\CHRONO TRIGGER` on 2026-12-22. The old `C:` and `E:` halves are joined
+there in one checkout with `private/` beside it.
+
+## Healing on h1
+
+**Verified-runtime.** [Healing events restore Schala](pc07_party_heal_v1.md) on h1, a 73-byte
+private patch on g1. The healing light at the End of Time brings all eight characters back to
+full, with a g1 control and a Shelter alongside. See the
+[report](../references/pc07_party_heal_v1.json).
+
+h1 is `private/test_runs/pc07_party_heal_h1/diagnostic.sfc`, SHA-256
+`0acf40514f9170629611c05d8f3322be28e0b79ecf3964fb8f7bc10daf389fcd`. Build on h1 from here.
+Small patches now share one builder, `tools/build_pc07_patch_v1.py`.
+
+**Next, in rough order:**
+
+- A victory pose. The engine plays animation `$0A` for each fighter: eight frame numbers and
+  eight durations, with a table per facing. Hers repeats the idle frame. All seven originals
+  spin through the four facings and then hold a signature pose. Andrei is choosing hers from
+  three mockups in `private/research/victory_v1/`.
+- The left panel of the Item and equipment pages, which calls her Wings. The name buffer at
+  `$9AE0` is filled from `$2C23 + 6 × ID` by `$C28839`, and the panel text at `$FFC82B` prints
+  five letters of it and then a space.
+- Her small sprite, which the Item page leaves out.
+- Reserve XP. The scan at `$C1F9EB` stops before character 7.
+- The save card, which lists only Crono and Marle.
+- Reverie's circle, which opens around Schala even when the erased enemy stands outside it.
+
 ## Level-ups on g1
 
 **Verified-runtime.** [Schala levels up](pc07_level_up_v1.md) on g1, a guarded private
@@ -10,25 +38,12 @@ the [report](../references/pc07_level_up_v1.json).
 
 g1 is `private/test_runs/pc07_growth_g1/diagnostic.sfc`, SHA-256
 `8e7b75f9847d360ec28c840807a3089fd4da2bd2e5e8c75f60fb53160691994d`. p2 is unchanged and stays
-the parent. Build on g1 from here.
+the parent.
 
 Schala now uses the authored caster stats instead of a copy of Crono's. Her Dream Techs
 needed no rebalancing: they share Magus's power bytes, and her level + Magic falls between
 Lucca's and his. The game does not assign these stats by itself yet. The tests start from
 prepared saves, and `tools/pc07_level_up.py convert` updates a p2 battery.
-
-**Next: healing.** Event commands `$F8–$FA` restore the party through loops at `$C28D05` and
-`$C28D45` that stop at `$2830`, so they skip Schala. Confirm it in the game with an event
-that heals the party, then extend both loops to her record only when `$2830` holds ID 7. The
-two loops must not touch the original Tech block at `$2CA0`.
-
-Then, in rough order:
-
-- Reserve XP. The scan at `$C1F9EB` stops before character 7.
-- The equipment page's left panel, which still calls her Wings.
-- The save card, which lists only Crono and Marle.
-- A victory pose, and Reverie's circle, which opens around Schala even when the erased
-  enemy stands outside it.
 
 Private sessions are in `private/research/level_up_v1/a/`, with the sources used in `src/`,
 a converted save in `saves/` and screenshots in `review/`. The public download is unchanged.

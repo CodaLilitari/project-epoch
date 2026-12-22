@@ -42,6 +42,11 @@ Lucca's and Magus's, and Dreamfall deals about 1,820 to each Imp Ace at level 53
 [Level-up results](docs/pc07_level_up_v1.md) and
 [evidence](references/pc07_level_up_v1.json).
 
+The healing light at the End of Time now restores her along with everyone else, and inns
+run the same code.
+[Healing results](docs/pc07_party_heal_v1.md) and
+[evidence](references/pc07_party_heal_v1.json).
+
 ## Development preview — 2026-10-20
 
 **In development — not yet truly playable.** This is an experimental inspection

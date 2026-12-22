@@ -2752,3 +2752,19 @@ builds no longer need Windows.
 
 Reading the retail code for this turned up a gap: healing events stop before Schala's
 record. That is the next step. No release artifact changed.
+
+## 2026-12-22 | Healing events restore Schala on h1
+
+**Verified-runtime** in six isolated Mesen 2.1.1 sessions on Linux x64, by Red (Claude).
+Event commands `$F8–$FA` healed only the seven original records. h1 patches 73 bytes of g1 so
+the healing light at the End of Time restores Schala too. On g1 she stayed at 1 HP while
+everyone else recovered. Shelters already included her. See the
+[test page](pc07_party_heal_v1.md).
+
+The [report](../references/pc07_party_heal_v1.json) has SHA-256
+`6b55b14f29272141657ff8bda4afef6a57d3683601330d25efd15db60bf2d5b8`.
+Ten new offline tests passed. Both builds healed 400 random parties identically apart from her
+record. Small patches now share one guarded builder and contract.
+
+The project moved to `D:\CHRONO TRIGGER`. All 96,430 files were read back and matched the
+SHA-256 of their originals, and h1 rebuilt byte for byte from the new location.

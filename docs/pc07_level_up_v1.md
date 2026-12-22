@@ -144,9 +144,7 @@ changing only the listed XP, TP and Schala stats, then binds the sidecar again.
 Still open, all inherited from p2:
 
 - Schala earns no XP in reserve. The scan at `$C1F9EB` stops before character 7.
-- Healing events skip her. Commands `$F8–$FA` run the loops at `$C28D05` and `$C28D45`, which
-  stop at `$2830`, where her record starts. This comes from reading the code and has not been
-  tried in the game.
+- Healing events skip her on g1. [h1 fixes this](pc07_party_heal_v1.md).
 - The equipment page still calls her Wings.
 - She stands still while Crono and Marle celebrate a win.
 - The save card lists only Crono and Marle.

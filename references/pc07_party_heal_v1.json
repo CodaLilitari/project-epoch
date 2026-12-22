@@ -1,0 +1,256 @@
+{
+  "battery_sha256": "babe2f1e0131d3aee4cd578ea896cca84c0be3ba51ad70ab6342f7aae73d70a3",
+  "cases": {
+    "control": {
+      "rom": "g1",
+      "runs": {
+        "ones": {
+          "hp": [
+            969,
+            898,
+            909,
+            999,
+            894,
+            963,
+            952,
+            1
+          ],
+          "mp": [
+            93,
+            97,
+            99,
+            83,
+            87,
+            86,
+            98,
+            0
+          ],
+          "receipt_sha256": "878557b66d573aeb3dc4e4f45ca36d7b952f3f250d9864c642351a454c8e047c",
+          "restored": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "schala_hp": 1,
+          "schala_mp": 0,
+          "trace_sha256": "5e81a4619d7ed90c6ff8d5218923a34bbb4aea1f46582ac7b8040d009a6119de",
+          "uninitialized_reads": 29
+        },
+        "zeros": {
+          "hp": [
+            969,
+            898,
+            909,
+            999,
+            894,
+            963,
+            952,
+            1
+          ],
+          "mp": [
+            93,
+            97,
+            99,
+            83,
+            87,
+            86,
+            98,
+            0
+          ],
+          "receipt_sha256": "6222489ba909920e06e92e1636cc012cd66bec69c39f631838b644dd9232a748",
+          "restored": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "schala_hp": 1,
+          "schala_mp": 0,
+          "trace_sha256": "5e81a4619d7ed90c6ff8d5218923a34bbb4aea1f46582ac7b8040d009a6119de",
+          "uninitialized_reads": 29
+        }
+      }
+    },
+    "light": {
+      "rom": "h1",
+      "runs": {
+        "ones": {
+          "hp": [
+            969,
+            898,
+            909,
+            999,
+            894,
+            963,
+            952,
+            780
+          ],
+          "mp": [
+            93,
+            97,
+            99,
+            83,
+            87,
+            86,
+            98,
+            95
+          ],
+          "receipt_sha256": "bad0e6ea15cb43938093f63574d4627669c4b4f9b79ed7ce5a1d688ed113ff8a",
+          "restored": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "schala_hp": 780,
+          "schala_mp": 95,
+          "trace_sha256": "3017ea45edd61927856d3f55044515e16bf93824dbc96c467acbc41b0fd1c7e1",
+          "uninitialized_reads": 29
+        },
+        "zeros": {
+          "hp": [
+            969,
+            898,
+            909,
+            999,
+            894,
+            963,
+            952,
+            780
+          ],
+          "mp": [
+            93,
+            97,
+            99,
+            83,
+            87,
+            86,
+            98,
+            95
+          ],
+          "receipt_sha256": "e81c2c4542d313dc1058755aaa9bf33c836f0795011bcfb17ebadd50e5a4b96d",
+          "restored": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "schala_hp": 780,
+          "schala_mp": 95,
+          "trace_sha256": "3017ea45edd61927856d3f55044515e16bf93824dbc96c467acbc41b0fd1c7e1",
+          "uninitialized_reads": 29
+        }
+      }
+    },
+    "shelter": {
+      "rom": "h1",
+      "runs": {
+        "ones": {
+          "hp": [
+            969,
+            898,
+            1,
+            1,
+            1,
+            1,
+            1,
+            780
+          ],
+          "mp": [
+            93,
+            97,
+            0,
+            0,
+            0,
+            0,
+            0,
+            95
+          ],
+          "receipt_sha256": "c0a9a81dae0abc6722cb74a67bf903377b13bded6b41fb178b56760c58daf0bf",
+          "restored": [
+            0,
+            1,
+            7
+          ],
+          "schala_hp": 780,
+          "schala_mp": 95,
+          "trace_sha256": "4d32d8717f3657c5adb55e8872797aa775ea585d4c8d643d31bcc5b0f5a96888",
+          "uninitialized_reads": 29
+        },
+        "zeros": {
+          "hp": [
+            969,
+            898,
+            1,
+            1,
+            1,
+            1,
+            1,
+            780
+          ],
+          "mp": [
+            93,
+            97,
+            0,
+            0,
+            0,
+            0,
+            0,
+            95
+          ],
+          "receipt_sha256": "018edf77661ea088893844f0b53f9957fd65289a692b658cfb25bf050ee98fc5",
+          "restored": [
+            0,
+            1,
+            7
+          ],
+          "schala_hp": 780,
+          "schala_mp": 95,
+          "trace_sha256": "4d32d8717f3657c5adb55e8872797aa775ea585d4c8d643d31bcc5b0f5a96888",
+          "uninitialized_reads": 29
+        }
+      }
+    }
+  },
+  "emulator_sha256": {
+    "Mesen": "ae43f1438282aaaff90a009aa8ada648bc5d631b070656285d7de9cbff513b41"
+  },
+  "evidence_level": "verified-runtime",
+  "limits": "One of the game's 37 healing commands. They all run the two loops tested here. Schala in the third party position. No inn visited.",
+  "mesen_version": "2.1.1",
+  "prepared_sha256": "bddcd467186eae508d49c1998f775e004b31a50d999ed14747c8f1a0fe4d5875",
+  "reproduce": "docs/pc07_party_heal_v1.md",
+  "roms": {
+    "g1": "8e7b75f9847d360ec28c840807a3089fd4da2bd2e5e8c75f60fb53160691994d",
+    "h1": "0acf40514f9170629611c05d8f3322be28e0b79ecf3964fb8f7bc10daf389fcd"
+  },
+  "schema": "pc07_party_heal_v1",
+  "scope": "The End of Time's healing light and a Shelter, each from a fresh emulator process and repeated with power-on RAM filled with $00 and with $FF.",
+  "source_sha256": {
+    "epoch_mesen_runtime.py": "ebe53c36092f092292800e5c07a147438446d8d8d7f41ec89dc19dffeaf0629b",
+    "mini65816.py": "b8c040e4656359f817799d3c7db42030e52737510954afae8f8f87821d860635",
+    "pc07_dream_cast.py": "34a28bd177edda79d100beb022c226de87ab3f0ee6cca7dd655496f449857810",
+    "pc07_level_up.py": "75c0081d0f3c762efb8b8123cd7f5221f53e3cb934c1aff17db74c57cb4a0c04",
+    "pc07_mastery.py": "7708a978b02464e444124ac166a7285923402ce166135f37e246f12be59aedbc",
+    "pc07_party_heal.lua": "2da47ec42991a6e73f5a5f29b5d740d0b715d546f9509f67a975fb8d2614a669",
+    "pc07_party_heal.py": "4b20dcb38210f8b91d7a87d86a75bd981b9b18952b390eebf11a3589aed42b07",
+    "schala_progression.py": "e867d2d427d29ecd4fcc55734cd725dd5c05a4c650d40158d7e5dc379026d0d9",
+    "schala_sidecar.py": "b0b90239cc933c731ad8b5364a8115afa3b4a2f4ac2eaae4fd2323c0bdb0e0ef",
+    "schala_sidecar_v2.py": "d9d359261610137bc52c1ed99404fed8265f645f7b39860979881884fef58c24"
+  }
+}

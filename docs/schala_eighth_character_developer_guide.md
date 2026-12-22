@@ -31,13 +31,15 @@ for the change in evidence since the October 3 design notes.
 | [Private p2 mastery tests](pc07_dream_mastery_v1.md) | Four separate thresholds, controller-driven wins, in-game saves and fresh loads. The final menu offered eight Techs. A further win left Schala at 1,401 TP. |
 | [Private p2 cast tests](pc07_dream_casts_v1.md) | Silk Veil, Dream Mist, Reverie and Dreamfall cast after fresh loads, including three in one battle, 19 and 20 MP, and a save followed by a reload. |
 | [Private g1 level-up tests](pc07_level_up_v1.md) | Schala levels up with her own growth row and caster stats, alone and with the party, at a growth bracket, at level 99, and through a save and fresh load. |
+| [Private h1 healing tests](pc07_party_heal_v1.md) | The healing light at the End of Time restores all eight characters. Shelters already did. |
 
 ### Next test
 
-Heal PC07 with the party. Event commands `$F8–$FA` restore HP and MP through
-loops at `$C28D05` and `$C28D45` that stop at `$2830`, where her record starts.
-Confirm the gap with a healing event, extend both loops only when `$2830`
-holds ID 7, and recheck the seven original records and the original Tech block.
+Give PC07 a victory. The engine plays animation `$0A` at the end of a battle:
+eight frame numbers and eight durations, with a table per facing. Hers repeats
+the idle frame. Bind a spin and a signature pose, then win a battle from each
+facing and check the party exchange menu, which reuses entry `$0B` when a
+character is picked.
 
 ### Reading the earlier design notes
 
