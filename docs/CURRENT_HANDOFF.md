@@ -4,6 +4,19 @@ The project moved to `D:\CHRONO TRIGGER` on 2026-12-22. The old `C:` and `E:` ha
 there in one checkout with `private/` beside it. The old copies were removed, each file only after
 it matched `D:` byte for byte.
 
+**`D:` is offline.** Its cable failed later that day. Until a new one arrives:
+
+- Work from a fresh clone of `red/menus`. It has all of Red's work.
+- The private builds from p2 to m1, the 1,401 TP battery and m1's test sessions are in
+  `C:\CHRONO TRIGGER\_red_menus_waiting_for_D`. Each was checked against its recorded SHA-256. Start
+  with `READ ME FIRST.txt` there.
+- Only `D:` has the files Coda never pushed, the older recordings, p2's receipt and the clean ROM
+  the tests use. Coda's files include the source of the Dream Tech menus, `tools/pc07_dream_*`.
+  Its compiled code is in every build since p2.
+
+When `D:` is back, first put Coda's unpushed sources on a branch and copy `private/` to a second
+drive. Then move the waiting files over and check their hashes.
+
 ## Menus on m1
 
 **Verified-runtime.** [Every menu page works with Schala in the party](pc07_menus_v1.md). She has
