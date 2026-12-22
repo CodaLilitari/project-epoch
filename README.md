@@ -30,6 +30,12 @@ a duplicate unlock. [Results and test procedure](docs/pc07_dream_mastery_v1.md)
 and [machine-readable evidence](references/pc07_dream_mastery_v1.json)
 cover the private p2 build. The download below is unchanged.
 
+She has now cast all four after fresh loads. Dreamfall deals 1,264 damage to each of two
+Imp Aces for 20 MP, and Reverie erases a single enemy. MP costs, targets and battle
+cleanup held through three casts in one fight and through a save and reload.
+[Cast results](docs/pc07_dream_casts_v1.md) and
+[evidence](references/pc07_dream_casts_v1.json).
+
 ## Development preview — 2026-10-20
 
 **In development — not yet truly playable.** This is an experimental inspection

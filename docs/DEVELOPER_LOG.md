@@ -2710,3 +2710,23 @@ main branches both reached `6577f30`. Anonymous fetches returned the same
 now distinguishes the October preview from the p2 diagnostic and identifies
 the next casting test. [MAP-015](DATA_MAPPING_CORRECTIONS.md#map-015--pc07-activation-in-diagnostics)
 supersedes the old activation status. No game code or release artifact changed.
+
+## 2026-12-21 | Four Dream Techs cast after fresh loads
+
+**Verified-runtime** in 14 isolated Mesen 2.1.1 sessions on Linux x64, by Red (Claude).
+Silk Veil, Dream Mist, Reverie and Dreamfall each reached the right targets, charged
+their MP once and released the battle queue. A three-cast battle, a save followed by a
+reload, and the 19 and 20 MP boundary passed as well. The [test page](pc07_dream_casts_v1.md)
+has the results and limits.
+
+The [report](../references/pc07_dream_casts_v1.json) has SHA-256
+`29461c3150d9aa660c4e8ac9c8a939de75900842d627a3a744be1cbdd0ac2cab`.
+Six new offline tests passed, with 21 corrupted casts rejected. The six mastery tests and
+nine runtime staging tests still pass. No game code or release artifact changed.
+
+The uninitialized-read warnings and the one-poll save delay in the mastery sessions come
+from Mesen's random power-on RAM and retail code that reads it. New traces should pin
+`--snes.ramPowerOnState`.
+
+The two entries above are headed December 10. Their commits and session files are from
+December 20. Next, give PC07 a growth row and test a level-up.

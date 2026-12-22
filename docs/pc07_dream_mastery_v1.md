@@ -85,6 +85,9 @@ input polls and file digests can vary.
 
 ## Open observations
 
+Both questions below were answered on December 21. See
+[why the warnings and timing vary](pc07_dream_casts_v1.md#why-mesens-warnings-and-timing-vary).
+
 All nine sessions exited with the observer's success code 64 and empty stderr.
 They shared 29 CPU uninitialized-read notices, matching the address multiset
 of the earlier p2 Prism Seed battle. The Dream Mist earning route also logged

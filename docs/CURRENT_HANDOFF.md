@@ -1,5 +1,33 @@
 # Project Epoch current handoff
 
+## Dream Tech casts on p2
+
+**Verified-runtime.** [Schala cast Silk Veil, Dream Mist, Reverie and Dreamfall](pc07_dream_casts_v1.md)
+after fresh loads. Targets, MP, battle cleanup and the return to the field all passed,
+and so did a save after Dreamfall followed by a reload and another cast. With 19 MP the
+game declines Dreamfall and keeps her turn. With 20 MP it casts and leaves 0.
+
+Seven cases ran on two power-on RAM patterns. See the
+[14-session report](../references/pc07_dream_casts_v1.json). The CPU read warnings and
+the one-poll save delay from the mastery tests are now
+[explained](pc07_dream_casts_v1.md#why-mesens-warnings-and-timing-vary). They come from
+retail code reading RAM that Mesen fills with random bytes.
+
+**Next: a level-up.** p2 withholds XP from Schala whenever an award would reach her next
+level (`XpGate`, hooked at `$C1F9B1`), because the retail growth tables have only seven
+rows. Give PC07 her own row in named expanded storage, using the
+[authored growth data](schala_progression_foundation_v0.md). Then win a fight that
+crosses a level, save, reload and compare. Her current p2 stats still come from a donor
+record, so decide first whether level 53 keeps those numbers or moves to the authored
+curve.
+
+After that, the save card. It lists only Crono and Marle. One design question is also
+open: Reverie draws its circle around Schala even when the erased enemy stands outside it.
+
+Private sessions are in `private/research/dream_cast_v1/a/`, with a review sheet in
+`review/dream_casts_review.png` and the RAM experiment in `ram/`. The public download is
+unchanged.
+
 ## Dream Tech mastery on p2
 
 **Verified-runtime.** [Schala learned her final four Dream Techs](pc07_dream_mastery_v1.md)

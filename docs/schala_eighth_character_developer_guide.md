@@ -3,7 +3,7 @@
 Status: active engineering guide  
 Selected eighth character: Schala  
 Target logical playable ID: `$07`  
-Last updated: 2026-12-10
+Last updated: 2026-12-21
 
 Start with [CURRENT_HANDOFF.md](CURRENT_HANDOFF.md). For chronological
 handoff, read [DEVELOPER_LOG.md](DEVELOPER_LOG.md). For
@@ -16,7 +16,7 @@ a genuine eighth playable character. Update it whenever a ROM fact is proved,
 an architectural decision changes, a builder emits a new artifact, or an
 emulator checkpoint is completed.
 
-## Current diagnostic status, December 10
+## Current diagnostic status, December 21
 
 Schala now occupies logical PC `$07` on selected diagnostic routes. She keeps a
 separate record. The original seven characters retain their own records, and
@@ -29,15 +29,15 @@ for the change in evidence since the October 3 design notes.
 | [Native party selection](schala_party_selection_milestone_2026_10_15.md) | Removing and reselecting Schala with reserve paging and Gaspar retained. |
 | [October 20 preview](epoch_development_release_2026_10_20.md) | The public inspection package predates the Dream Tech learning work. Its Tech tab can display Epoch's name for Schala. |
 | [Private p2 mastery tests](pc07_dream_mastery_v1.md) | Four separate thresholds, controller-driven wins, in-game saves and fresh loads. The final menu offered eight Techs. A further win left Schala at 1,401 TP. |
+| [Private p2 cast tests](pc07_dream_casts_v1.md) | Silk Veil, Dream Mist, Reverie and Dreamfall cast after fresh loads, including three in one battle, 19 and 20 MP, and a save followed by a reload. |
 
 ### Next test
 
-Start from the saved Dreamfall result identified by the final case in the
-[nine-session report](../references/pc07_dream_mastery_v1.json). Select the
-eighth Tech in battle. Record target choice, actual MP change against the
-listed 20 MP, the effect and return to control. Recheck the original Tech
-block and vehicle name. Menu selection alone cannot establish any of those
-casting results.
+Give PC07 a level-up. p2 withholds XP whenever an award would reach her next
+level, because the retail growth tables have seven rows. Install her
+[authored growth row](schala_progression_foundation_v0.md) in named expanded
+storage, win a fight that crosses a level, then save and reload. Recheck the
+seven original records, the original Tech block and the vehicle name.
 
 ### Reading the earlier design notes
 

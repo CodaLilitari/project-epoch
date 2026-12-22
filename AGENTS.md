@@ -604,9 +604,11 @@ These are separate namespaces. Never conflate them.
 ## Current milestone
 
 [Dream Tech mastery on the private p2 diagnostic](docs/pc07_dream_mastery_v1.md)
-is verified for four independent prepared starts. The next test is casting
-Dreamfall after a fresh load. Use the [current handoff](docs/CURRENT_HANDOFF.md)
-and [report](references/pc07_dream_mastery_v1.json). This evidence does not
+is verified for four independent prepared starts, and
+[all four of those Techs cast](docs/pc07_dream_casts_v1.md) after fresh loads. The next
+step is a level-up for PC07. Use the [current handoff](docs/CURRENT_HANDOFF.md) and
+the [mastery](references/pc07_dream_mastery_v1.json) and
+[cast](references/pc07_dream_casts_v1.json) reports. This evidence does not
 promote a production hook, change the public download or authorize a ROM
 write. The earlier design gates below retain their historical scope.
 

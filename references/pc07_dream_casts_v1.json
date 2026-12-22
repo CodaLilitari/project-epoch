@@ -1,0 +1,557 @@
+{
+  "battery_sha256": "babe2f1e0131d3aee4cd578ea896cca84c0be3ba51ad70ab6342f7aae73d70a3",
+  "cases": {
+    "chain": {
+      "after": "",
+      "casts": "84,86:right,87",
+      "runs": {
+        "ones": {
+          "casts": [
+            {
+              "declined": false,
+              "id": 132,
+              "mp_after": 85,
+              "mp_before": 93,
+              "returned_poll": 5601,
+              "row_poll": 5361,
+              "targets": [
+                2
+              ],
+              "tech": "Silk Veil"
+            },
+            {
+              "declined": false,
+              "id": 134,
+              "mp_after": 70,
+              "mp_before": 85,
+              "returned_poll": 6533,
+              "row_poll": 5932,
+              "targets": [
+                7
+              ],
+              "tech": "Reverie"
+            },
+            {
+              "damage": [
+                1260
+              ],
+              "declined": false,
+              "id": 135,
+              "mp_after": 50,
+              "mp_before": 70,
+              "returned_poll": 7425,
+              "row_poll": 6894,
+              "targets": [
+                3
+              ],
+              "tech": "Dreamfall"
+            }
+          ],
+          "end_poll": 7879,
+          "input_sha256": "babe2f1e0131d3aee4cd578ea896cca84c0be3ba51ad70ab6342f7aae73d70a3",
+          "output_sha256": "babe2f1e0131d3aee4cd578ea896cca84c0be3ba51ad70ab6342f7aae73d70a3",
+          "receipt_sha256": "251caa5906ea7e42323b66eaf4defde174f1dd3f6621d46df797108c5ddca201",
+          "screenshots": 72,
+          "trace_sha256": "9ae8bba1263fb8efdcdd955d8efa339f71340ccd0d50f264648c663b800dcf05",
+          "uninitialized_reads": 30,
+          "won_poll": 7558
+        },
+        "zeros": {
+          "casts": [
+            {
+              "declined": false,
+              "id": 132,
+              "mp_after": 85,
+              "mp_before": 93,
+              "returned_poll": 5601,
+              "row_poll": 5361,
+              "targets": [
+                2
+              ],
+              "tech": "Silk Veil"
+            },
+            {
+              "declined": false,
+              "id": 134,
+              "mp_after": 70,
+              "mp_before": 85,
+              "returned_poll": 6533,
+              "row_poll": 5932,
+              "targets": [
+                7
+              ],
+              "tech": "Reverie"
+            },
+            {
+              "damage": [
+                1260
+              ],
+              "declined": false,
+              "id": 135,
+              "mp_after": 50,
+              "mp_before": 70,
+              "returned_poll": 7425,
+              "row_poll": 6894,
+              "targets": [
+                3
+              ],
+              "tech": "Dreamfall"
+            }
+          ],
+          "end_poll": 7879,
+          "input_sha256": "babe2f1e0131d3aee4cd578ea896cca84c0be3ba51ad70ab6342f7aae73d70a3",
+          "output_sha256": "babe2f1e0131d3aee4cd578ea896cca84c0be3ba51ad70ab6342f7aae73d70a3",
+          "receipt_sha256": "427a2389db8ff21916ea2a612a09bc9308898d61653570c1c7f6598d970f86eb",
+          "screenshots": 72,
+          "trace_sha256": "550d620cdd6b483eb543a9601da9ee230258b410a412029ccaf9f8c295844826",
+          "uninitialized_reads": 30,
+          "won_poll": 7558
+        }
+      },
+      "start": "mastered"
+    },
+    "dreamfall": {
+      "after": "save",
+      "casts": "87",
+      "runs": {
+        "ones": {
+          "casts": [
+            {
+              "damage": [
+                1264,
+                1264
+              ],
+              "declined": false,
+              "id": 135,
+              "mp_after": 73,
+              "mp_before": 93,
+              "returned_poll": 5952,
+              "row_poll": 5421,
+              "targets": [
+                3,
+                7
+              ],
+              "tech": "Dreamfall"
+            }
+          ],
+          "end_poll": 8799,
+          "input_sha256": "babe2f1e0131d3aee4cd578ea896cca84c0be3ba51ad70ab6342f7aae73d70a3",
+          "output_sha256": "a29aec5d56276592a04d8415edd8035f70ee2d2f503af3fa2d30fe01d7bae650",
+          "receipt_sha256": "159ef9662ece652c2663864a33896f89a72a58efdaa0746bf31f59f022b1f3f4",
+          "screenshots": 29,
+          "trace_sha256": "2a77cda9d8c7cea72025afda50f1ba41318dd19d14dd0fafd96e71efc2b24bce",
+          "uninitialized_reads": 30,
+          "won_poll": 6129
+        },
+        "zeros": {
+          "casts": [
+            {
+              "damage": [
+                1264,
+                1264
+              ],
+              "declined": false,
+              "id": 135,
+              "mp_after": 73,
+              "mp_before": 93,
+              "returned_poll": 5952,
+              "row_poll": 5421,
+              "targets": [
+                3,
+                7
+              ],
+              "tech": "Dreamfall"
+            }
+          ],
+          "end_poll": 8799,
+          "input_sha256": "babe2f1e0131d3aee4cd578ea896cca84c0be3ba51ad70ab6342f7aae73d70a3",
+          "output_sha256": "b5d7594e99676ada5d9d5b0f453ea05de8cf55764c6a17a6935ee56fe5420a16",
+          "receipt_sha256": "cd6c446ea0a52f068d69e3a290722e7cf31a66dfea05ec70e2041cd534e3cd79",
+          "screenshots": 29,
+          "trace_sha256": "a2273ca632e9dcd96b69cdf4fa877de2ded9989cb81c1c4cf3818b3f7a0570d0",
+          "uninitialized_reads": 30,
+          "won_poll": 6129
+        }
+      },
+      "start": "mastered"
+    },
+    "mp19": {
+      "after": "",
+      "casts": "87,85",
+      "runs": {
+        "ones": {
+          "casts": [
+            {
+              "declined": true,
+              "id": 135,
+              "mp_after": 19,
+              "mp_before": 19,
+              "row_poll": 5421,
+              "tech": "Dreamfall"
+            },
+            {
+              "damage": [
+                833,
+                833
+              ],
+              "declined": false,
+              "id": 133,
+              "mp_after": 9,
+              "mp_before": 19,
+              "returned_poll": 6080,
+              "row_poll": 5641,
+              "targets": [
+                3,
+                7
+              ],
+              "tech": "Dream Mist"
+            }
+          ],
+          "end_poll": 6572,
+          "input_sha256": "1b1d450618fcc5ad57af08af473e311ed6c8f4c53be67d1218e4ad8e70732f2e",
+          "output_sha256": "1b1d450618fcc5ad57af08af473e311ed6c8f4c53be67d1218e4ad8e70732f2e",
+          "receipt_sha256": "609a660ed45ab089d6a81fc5a6e57124cb6f1e1471af7b47a5e614dc5427debe",
+          "screenshots": 26,
+          "trace_sha256": "d3ecc5aa955fd4f5c0d890906caf18a84e5a537ce37ad6113c18d78ffca19669",
+          "uninitialized_reads": 30,
+          "won_poll": 6257
+        },
+        "zeros": {
+          "casts": [
+            {
+              "declined": true,
+              "id": 135,
+              "mp_after": 19,
+              "mp_before": 19,
+              "row_poll": 5421,
+              "tech": "Dreamfall"
+            },
+            {
+              "damage": [
+                833,
+                833
+              ],
+              "declined": false,
+              "id": 133,
+              "mp_after": 9,
+              "mp_before": 19,
+              "returned_poll": 6080,
+              "row_poll": 5641,
+              "targets": [
+                3,
+                7
+              ],
+              "tech": "Dream Mist"
+            }
+          ],
+          "end_poll": 6572,
+          "input_sha256": "1b1d450618fcc5ad57af08af473e311ed6c8f4c53be67d1218e4ad8e70732f2e",
+          "output_sha256": "1b1d450618fcc5ad57af08af473e311ed6c8f4c53be67d1218e4ad8e70732f2e",
+          "receipt_sha256": "22bf1a1d7bdb75b2d67c8f1134f971110d0acea61d80e79c726f01ed1d1effc9",
+          "screenshots": 26,
+          "trace_sha256": "e317c29158633aecdbe996182b662c37fca3285ee60092f81b6c685e6b692ee3",
+          "uninitialized_reads": 30,
+          "won_poll": 6257
+        }
+      },
+      "start": "19"
+    },
+    "mp20": {
+      "after": "",
+      "casts": "87",
+      "runs": {
+        "ones": {
+          "casts": [
+            {
+              "damage": [
+                1264,
+                1264
+              ],
+              "declined": false,
+              "id": 135,
+              "mp_after": 0,
+              "mp_before": 20,
+              "returned_poll": 5953,
+              "row_poll": 5421,
+              "targets": [
+                3,
+                7
+              ],
+              "tech": "Dreamfall"
+            }
+          ],
+          "end_poll": 6444,
+          "input_sha256": "087122c23fc548165186b9d8fc11e7737fc241eec05807f96a25e351cbe82240",
+          "output_sha256": "087122c23fc548165186b9d8fc11e7737fc241eec05807f96a25e351cbe82240",
+          "receipt_sha256": "a2d60d503a0d9b16a3319743e474814a243eb72b760cf8614aba611266a5e0c8",
+          "screenshots": 29,
+          "trace_sha256": "5e2a62447caeb1eb098e66c11e888b8a2f1bd951648c4ade87be33dc8b1a7fe2",
+          "uninitialized_reads": 30,
+          "won_poll": 6129
+        },
+        "zeros": {
+          "casts": [
+            {
+              "damage": [
+                1264,
+                1264
+              ],
+              "declined": false,
+              "id": 135,
+              "mp_after": 0,
+              "mp_before": 20,
+              "returned_poll": 5953,
+              "row_poll": 5421,
+              "targets": [
+                3,
+                7
+              ],
+              "tech": "Dreamfall"
+            }
+          ],
+          "end_poll": 6444,
+          "input_sha256": "087122c23fc548165186b9d8fc11e7737fc241eec05807f96a25e351cbe82240",
+          "output_sha256": "087122c23fc548165186b9d8fc11e7737fc241eec05807f96a25e351cbe82240",
+          "receipt_sha256": "c29ea3dac360cb18616964413dc5d39b4dc0b8daeab550d2e811181310f67374",
+          "screenshots": 29,
+          "trace_sha256": "662370228e6e63c313016e4d43f6b3efcf9682a92fca73e02f3b76908072eaa9",
+          "uninitialized_reads": 30,
+          "won_poll": 6129
+        }
+      },
+      "start": "20"
+    },
+    "reload": {
+      "after": "",
+      "casts": "85",
+      "runs": {
+        "ones": {
+          "casts": [
+            {
+              "damage": [
+                833,
+                833
+              ],
+              "declined": false,
+              "id": 133,
+              "mp_after": 63,
+              "mp_before": 73,
+              "returned_poll": 5820,
+              "row_poll": 5381,
+              "targets": [
+                3,
+                7
+              ],
+              "tech": "Dream Mist"
+            }
+          ],
+          "end_poll": 6311,
+          "input_sha256": "a29aec5d56276592a04d8415edd8035f70ee2d2f503af3fa2d30fe01d7bae650",
+          "output_sha256": "a29aec5d56276592a04d8415edd8035f70ee2d2f503af3fa2d30fe01d7bae650",
+          "receipt_sha256": "5015acb1a1db28f5e715a845ff1c4c3c809eab5e692f18af8d282e3f94436edc",
+          "screenshots": 24,
+          "trace_sha256": "4d3e955db4c9c098bd35ecef5b22f5f53820c3f4c852750a197aafafdefc7eb3",
+          "uninitialized_reads": 30,
+          "won_poll": 5996
+        },
+        "zeros": {
+          "casts": [
+            {
+              "damage": [
+                833,
+                833
+              ],
+              "declined": false,
+              "id": 133,
+              "mp_after": 63,
+              "mp_before": 73,
+              "returned_poll": 5820,
+              "row_poll": 5381,
+              "targets": [
+                3,
+                7
+              ],
+              "tech": "Dream Mist"
+            }
+          ],
+          "end_poll": 6311,
+          "input_sha256": "b5d7594e99676ada5d9d5b0f453ea05de8cf55764c6a17a6935ee56fe5420a16",
+          "output_sha256": "b5d7594e99676ada5d9d5b0f453ea05de8cf55764c6a17a6935ee56fe5420a16",
+          "receipt_sha256": "c60ebf7372bd3bc91633a2c90378bd85f7a1b07eb9659d928f295748c7655dd4",
+          "screenshots": 24,
+          "trace_sha256": "8ce8eeef66b51b486bfe8c2d0ca40ce722e1fc34a80ad2a6a92a13551c571d55",
+          "uninitialized_reads": 30,
+          "won_poll": 5996
+        }
+      },
+      "start": "dreamfall"
+    },
+    "reverie": {
+      "after": "",
+      "casts": "86",
+      "runs": {
+        "ones": {
+          "casts": [
+            {
+              "declined": false,
+              "id": 134,
+              "mp_after": 78,
+              "mp_before": 93,
+              "returned_poll": 5979,
+              "row_poll": 5401,
+              "targets": [
+                3
+              ],
+              "tech": "Reverie"
+            }
+          ],
+          "end_poll": 6703,
+          "input_sha256": "babe2f1e0131d3aee4cd578ea896cca84c0be3ba51ad70ab6342f7aae73d70a3",
+          "output_sha256": "babe2f1e0131d3aee4cd578ea896cca84c0be3ba51ad70ab6342f7aae73d70a3",
+          "receipt_sha256": "021dc9999bf857da13b38215f3e0420f5b8faefa42b2d726cb92385a80ffddd7",
+          "screenshots": 31,
+          "trace_sha256": "3cf7287fa4bd7fdee8242762411cd9d15faa6d98ddb3723f1371073f93b6611c",
+          "uninitialized_reads": 30,
+          "won_poll": 6375
+        },
+        "zeros": {
+          "casts": [
+            {
+              "declined": false,
+              "id": 134,
+              "mp_after": 78,
+              "mp_before": 93,
+              "returned_poll": 5979,
+              "row_poll": 5401,
+              "targets": [
+                3
+              ],
+              "tech": "Reverie"
+            }
+          ],
+          "end_poll": 6703,
+          "input_sha256": "babe2f1e0131d3aee4cd578ea896cca84c0be3ba51ad70ab6342f7aae73d70a3",
+          "output_sha256": "babe2f1e0131d3aee4cd578ea896cca84c0be3ba51ad70ab6342f7aae73d70a3",
+          "receipt_sha256": "6ea937fb42ac65278eb8fc822da33ac0c41ae308851715130091a68091488425",
+          "screenshots": 31,
+          "trace_sha256": "986d86b49a1e6817f978a44ed464aba33536af9705f2468f152fd2ed9f8e412f",
+          "uninitialized_reads": 30,
+          "won_poll": 6375
+        }
+      },
+      "start": "mastered"
+    },
+    "silk_veil": {
+      "after": "expire",
+      "casts": "84:right",
+      "runs": {
+        "ones": {
+          "barrier_polls": 2075,
+          "casts": [
+            {
+              "declined": false,
+              "id": 132,
+              "mp_after": 85,
+              "mp_before": 93,
+              "returned_poll": 5621,
+              "row_poll": 5361,
+              "targets": [
+                0
+              ],
+              "tech": "Silk Veil"
+            }
+          ],
+          "end_poll": 8637,
+          "input_sha256": "babe2f1e0131d3aee4cd578ea896cca84c0be3ba51ad70ab6342f7aae73d70a3",
+          "output_sha256": "babe2f1e0131d3aee4cd578ea896cca84c0be3ba51ad70ab6342f7aae73d70a3",
+          "receipt_sha256": "995343d7cf3100b9f8419ed4f94f5f179c846406416f256bc1039d223b312c0b",
+          "screenshots": 14,
+          "trace_sha256": "d7700edfb7c25e69e1899bc737d4a2045e8216627d598327e9bbd576a3264e31",
+          "uninitialized_reads": 30,
+          "won_poll": 8322
+        },
+        "zeros": {
+          "barrier_polls": 2075,
+          "casts": [
+            {
+              "declined": false,
+              "id": 132,
+              "mp_after": 85,
+              "mp_before": 93,
+              "returned_poll": 5621,
+              "row_poll": 5361,
+              "targets": [
+                0
+              ],
+              "tech": "Silk Veil"
+            }
+          ],
+          "end_poll": 8637,
+          "input_sha256": "babe2f1e0131d3aee4cd578ea896cca84c0be3ba51ad70ab6342f7aae73d70a3",
+          "output_sha256": "babe2f1e0131d3aee4cd578ea896cca84c0be3ba51ad70ab6342f7aae73d70a3",
+          "receipt_sha256": "7d2c731b0a7b58c36dd2feb5d6ad24687f3a1f13f85e859aaeb2f06a1e13fadb",
+          "screenshots": 14,
+          "trace_sha256": "3977be9cc093673c99c2cde01a35561251f94996cd8d93b2e4d8bb9263e6509b",
+          "uninitialized_reads": 30,
+          "won_poll": 8322
+        }
+      },
+      "start": "mastered"
+    }
+  },
+  "emulator_sha256": {
+    "Mesen": "ae43f1438282aaaff90a009aa8ada648bc5d631b070656285d7de9cbff513b41"
+  },
+  "evidence_level": "verified-runtime",
+  "limits": "One encounter, one party order and one facing. Prepared MP in mp19 and mp20. No resistant enemy, multi-round fight, vehicle travel or release compatibility tested.",
+  "mesen_version": "2.1.1",
+  "p2_sha256": "9ae413f65c657aec1c1b0a18f72dc9849c873cbed712f904d5d25d9907b7f8ab",
+  "prepared_sha256": {
+    "19": "1b1d450618fcc5ad57af08af473e311ed6c8f4c53be67d1218e4ad8e70732f2e",
+    "20": "087122c23fc548165186b9d8fc11e7737fc241eec05807f96a25e351cbe82240"
+  },
+  "reproduce": "docs/pc07_dream_casts_v1.md",
+  "schema": "pc07_dream_casts_v1",
+  "scope": "Seven controller-driven cases on the private p2 diagnostic, each from a fresh emulator process and repeated with power-on RAM filled with $00 and with $FF.",
+  "source_sha256": {
+    "epoch_mesen_runtime.py": "ebe53c36092f092292800e5c07a147438446d8d8d7f41ec89dc19dffeaf0629b",
+    "inspect_ct_srm.py": "29ac0d38cb314410fbe2d6021cc8181bda82a49f0d75d7adf8080b04776f6e67",
+    "pc07_dream_cast.lua": "5d1e88819db68ff8864985e364159edc014c4ed0a2f662b078c27aedc2bd0dca",
+    "pc07_dream_cast.py": "34a28bd177edda79d100beb022c226de87ab3f0ee6cca7dd655496f449857810",
+    "pc07_mastery.py": "7708a978b02464e444124ac166a7285923402ce166135f37e246f12be59aedbc",
+    "schala_sidecar.py": "b0b90239cc933c731ad8b5364a8115afa3b4a2f4ac2eaae4fd2323c0bdb0e0ef",
+    "schala_sidecar_v2.py": "d9d359261610137bc52c1ed99404fed8265f645f7b39860979881884fef58c24"
+  },
+  "uninitialized_read_addresses": [
+    "$00051D",
+    "$000548",
+    "$000549",
+    "$000560",
+    "$000561",
+    "$00056C",
+    "$00056D",
+    "$000578",
+    "$000579",
+    "$000584",
+    "$000585",
+    "$000590",
+    "$000591",
+    "$00059C",
+    "$00059D",
+    "$0005A8",
+    "$0005A9",
+    "$0005B2",
+    "$0005B7",
+    "$0005BC",
+    "$0005C1",
+    "$0005C6",
+    "$0005CB",
+    "$0005D0",
+    "$0005D5",
+    "$0005DA",
+    "$0005DF",
+    "$0005E4",
+    "$0005E9",
+    "$7E0575"
+  ]
+}
