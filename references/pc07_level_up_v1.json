@@ -1,0 +1,1129 @@
+{
+  "battery_sha256": "babe2f1e0131d3aee4cd578ea896cca84c0be3ba51ad70ab6342f7aae73d70a3",
+  "cases": {
+    "again": {
+      "after": "",
+      "casts": "87",
+      "rom": "g1",
+      "runs": {
+        "ones": {
+          "banners": [],
+          "damage": [
+            1853,
+            1857
+          ],
+          "enemy_magic_defense": 50,
+          "input_sha256": "fb2005f8efd3628f48e05a92cbf6ce62a6604fbf5d42a457283677cfb20f7e4e",
+          "level": 54,
+          "magic": 65,
+          "output_sha256": "fb2005f8efd3628f48e05a92cbf6ce62a6604fbf5d42a457283677cfb20f7e4e",
+          "receipt_sha256": "21113a00ec523544333e4051f08d2f06528a28de58d8d0256bd9f2d3d6f42b55",
+          "schala_after": {
+            "hp": 795,
+            "level": 54,
+            "mp": 96,
+            "stats": {
+              "evade": 32,
+              "hit": 22,
+              "magic": 65,
+              "magic_defense": 89,
+              "power": 15,
+              "speed": 10,
+              "stamina": 39
+            },
+            "xp_left": 16248
+          },
+          "schala_before": {
+            "hp": 795,
+            "level": 54,
+            "mp": 96,
+            "stats": {
+              "evade": 32,
+              "hit": 22,
+              "magic": 65,
+              "magic_defense": 89,
+              "power": 15,
+              "speed": 10,
+              "stamina": 39
+            },
+            "xp_left": 16270
+          },
+          "spell": "Dreamfall",
+          "trace_sha256": "4aa99f468e38d4589a6ddb054675ea3199347b7b61498632cf901969270f6533",
+          "uninitialized_reads": 30
+        },
+        "zeros": {
+          "banners": [],
+          "damage": [
+            1853,
+            1857
+          ],
+          "enemy_magic_defense": 50,
+          "input_sha256": "c3cd8088cb928347fc90d3e3bead0900d8ac4e40de6be01a2bb8350b7e6071ee",
+          "level": 54,
+          "magic": 65,
+          "output_sha256": "c3cd8088cb928347fc90d3e3bead0900d8ac4e40de6be01a2bb8350b7e6071ee",
+          "receipt_sha256": "66e3067e8744d127e4fcff2c3e8697e3d3f3a645b6f9200c5c2fc946f34d28cc",
+          "schala_after": {
+            "hp": 795,
+            "level": 54,
+            "mp": 96,
+            "stats": {
+              "evade": 32,
+              "hit": 22,
+              "magic": 65,
+              "magic_defense": 89,
+              "power": 15,
+              "speed": 10,
+              "stamina": 39
+            },
+            "xp_left": 16248
+          },
+          "schala_before": {
+            "hp": 795,
+            "level": 54,
+            "mp": 96,
+            "stats": {
+              "evade": 32,
+              "hit": 22,
+              "magic": 65,
+              "magic_defense": 89,
+              "power": 15,
+              "speed": 10,
+              "stamina": 39
+            },
+            "xp_left": 16270
+          },
+          "spell": "Dreamfall",
+          "trace_sha256": "4aa99f468e38d4589a6ddb054675ea3199347b7b61498632cf901969270f6533",
+          "uninitialized_reads": 30
+        }
+      },
+      "start": "exact",
+      "xp_needed": {}
+    },
+    "bracket": {
+      "after": "",
+      "casts": "87",
+      "rom": "g1",
+      "runs": {
+        "ones": {
+          "banners": [
+            {
+              "character": 7,
+              "message": 4,
+              "seat": 2
+            }
+          ],
+          "damage": [
+            1098,
+            1099
+          ],
+          "enemy_magic_defense": 50,
+          "input_sha256": "e949bfb8750dc4255ee4c5de27a654f84ee67efb9a0b09f4996b39ab3a1ec714",
+          "level": 30,
+          "magic": 40,
+          "output_sha256": "e949bfb8750dc4255ee4c5de27a654f84ee67efb9a0b09f4996b39ab3a1ec714",
+          "receipt_sha256": "f2a83ca6b1efb353e9c1143d32898280742dbb29ad1db1a22983e14b3d7a0b5b",
+          "schala_after": {
+            "hp": 450,
+            "level": 31,
+            "mp": 73,
+            "stats": {
+              "evade": 22,
+              "hit": 16,
+              "magic": 41,
+              "magic_defense": 55,
+              "power": 9,
+              "speed": 10,
+              "stamina": 24
+            },
+            "xp_left": 5690
+          },
+          "schala_before": {
+            "hp": 435,
+            "level": 30,
+            "mp": 72,
+            "stats": {
+              "evade": 22,
+              "hit": 15,
+              "magic": 40,
+              "magic_defense": 53,
+              "power": 9,
+              "speed": 10,
+              "stamina": 23
+            },
+            "xp_left": 22
+          },
+          "spell": "Dreamfall",
+          "trace_sha256": "db4b32ca85fec8d15f1d30deed42581ed94e6165fdd7cec530372b9eeb5986f7",
+          "uninitialized_reads": 30
+        },
+        "zeros": {
+          "banners": [
+            {
+              "character": 7,
+              "message": 4,
+              "seat": 2
+            }
+          ],
+          "damage": [
+            1098,
+            1099
+          ],
+          "enemy_magic_defense": 50,
+          "input_sha256": "e949bfb8750dc4255ee4c5de27a654f84ee67efb9a0b09f4996b39ab3a1ec714",
+          "level": 30,
+          "magic": 40,
+          "output_sha256": "e949bfb8750dc4255ee4c5de27a654f84ee67efb9a0b09f4996b39ab3a1ec714",
+          "receipt_sha256": "0626f36da987f1893c299a4951335ff0e48d1eb89ab4877baa6d4cbb90e46c2d",
+          "schala_after": {
+            "hp": 450,
+            "level": 31,
+            "mp": 73,
+            "stats": {
+              "evade": 22,
+              "hit": 16,
+              "magic": 41,
+              "magic_defense": 55,
+              "power": 9,
+              "speed": 10,
+              "stamina": 24
+            },
+            "xp_left": 5690
+          },
+          "schala_before": {
+            "hp": 435,
+            "level": 30,
+            "mp": 72,
+            "stats": {
+              "evade": 22,
+              "hit": 15,
+              "magic": 40,
+              "magic_defense": 53,
+              "power": 9,
+              "speed": 10,
+              "stamina": 23
+            },
+            "xp_left": 22
+          },
+          "spell": "Dreamfall",
+          "trace_sha256": "db4b32ca85fec8d15f1d30deed42581ed94e6165fdd7cec530372b9eeb5986f7",
+          "uninitialized_reads": 30
+        }
+      },
+      "start": "30",
+      "xp_needed": {
+        "7": 22
+      }
+    },
+    "cap": {
+      "after": "",
+      "casts": "87",
+      "rom": "g1",
+      "runs": {
+        "ones": {
+          "banners": [
+            {
+              "character": 7,
+              "message": 4,
+              "seat": 2
+            }
+          ],
+          "damage": [
+            3087,
+            3081
+          ],
+          "enemy_magic_defense": 50,
+          "input_sha256": "5942eb6b4f8662ebc6c1ce3d9f593990493541b97716bec1994ce499bbef39d5",
+          "level": 98,
+          "magic": 99,
+          "output_sha256": "5942eb6b4f8662ebc6c1ce3d9f593990493541b97716bec1994ce499bbef39d5",
+          "receipt_sha256": "3301b7bd0026f6c5be1632dc2b8365a2a3e922b2dff834f4842132924f3f89c7",
+          "schala_after": {
+            "hp": 999,
+            "level": 99,
+            "mp": 99,
+            "stats": {
+              "evade": 53,
+              "hit": 36,
+              "magic": 99,
+              "magic_defense": 99,
+              "power": 26,
+              "speed": 10,
+              "stamina": 68
+            },
+            "xp_left": 0
+          },
+          "schala_before": {
+            "hp": 999,
+            "level": 98,
+            "mp": 99,
+            "stats": {
+              "evade": 52,
+              "hit": 36,
+              "magic": 99,
+              "magic_defense": 99,
+              "power": 26,
+              "speed": 10,
+              "stamina": 68
+            },
+            "xp_left": 22
+          },
+          "spell": "Dreamfall",
+          "trace_sha256": "f69c944d1e65782b6a89b844a5b2c4cf083d540dc1a226126b7ab8d13ed6dd4c",
+          "uninitialized_reads": 30
+        },
+        "zeros": {
+          "banners": [
+            {
+              "character": 7,
+              "message": 4,
+              "seat": 2
+            }
+          ],
+          "damage": [
+            3087,
+            3081
+          ],
+          "enemy_magic_defense": 50,
+          "input_sha256": "5942eb6b4f8662ebc6c1ce3d9f593990493541b97716bec1994ce499bbef39d5",
+          "level": 98,
+          "magic": 99,
+          "output_sha256": "5942eb6b4f8662ebc6c1ce3d9f593990493541b97716bec1994ce499bbef39d5",
+          "receipt_sha256": "fc150b5a15b9714b893da551a0b39802ac63c008f564c9c8c9d9805cf3263eb5",
+          "schala_after": {
+            "hp": 999,
+            "level": 99,
+            "mp": 99,
+            "stats": {
+              "evade": 53,
+              "hit": 36,
+              "magic": 99,
+              "magic_defense": 99,
+              "power": 26,
+              "speed": 10,
+              "stamina": 68
+            },
+            "xp_left": 0
+          },
+          "schala_before": {
+            "hp": 999,
+            "level": 98,
+            "mp": 99,
+            "stats": {
+              "evade": 52,
+              "hit": 36,
+              "magic": 99,
+              "magic_defense": 99,
+              "power": 26,
+              "speed": 10,
+              "stamina": 68
+            },
+            "xp_left": 22
+          },
+          "spell": "Dreamfall",
+          "trace_sha256": "f69c944d1e65782b6a89b844a5b2c4cf083d540dc1a226126b7ab8d13ed6dd4c",
+          "uninitialized_reads": 30
+        }
+      },
+      "start": "98",
+      "xp_needed": {
+        "7": 22
+      }
+    },
+    "control": {
+      "after": "",
+      "casts": "87",
+      "rom": "p2",
+      "runs": {
+        "ones": {
+          "banners": [
+            {
+              "character": 0,
+              "message": 4,
+              "seat": 0
+            },
+            {
+              "character": 1,
+              "message": 4,
+              "seat": 1
+            }
+          ],
+          "damage": [
+            1822,
+            1826
+          ],
+          "enemy_magic_defense": 50,
+          "input_sha256": "fb7916bf208c457c5c90ceb9244e5cb90afc3fb287a972bc37b5276b45832f3f",
+          "level": 53,
+          "magic": 64,
+          "output_sha256": "fb7916bf208c457c5c90ceb9244e5cb90afc3fb287a972bc37b5276b45832f3f",
+          "receipt_sha256": "ec8662c76f046c734eeb6c5cba4b9b9e97de8377a532a5bb1ed01f073cbe1938",
+          "schala_after": {
+            "hp": 780,
+            "level": 53,
+            "mp": 95,
+            "stats": {
+              "evade": 32,
+              "hit": 22,
+              "magic": 64,
+              "magic_defense": 88,
+              "power": 15,
+              "speed": 10,
+              "stamina": 38
+            },
+            "xp_left": 5
+          },
+          "schala_before": {
+            "hp": 780,
+            "level": 53,
+            "mp": 95,
+            "stats": {
+              "evade": 32,
+              "hit": 22,
+              "magic": 64,
+              "magic_defense": 88,
+              "power": 15,
+              "speed": 10,
+              "stamina": 38
+            },
+            "xp_left": 5
+          },
+          "spell": "Dreamfall",
+          "trace_sha256": "eac19d306f1ce7f83bef7cb355621861a27c976785a1d77b25bda9e43e696174",
+          "uninitialized_reads": 30
+        },
+        "zeros": {
+          "banners": [
+            {
+              "character": 0,
+              "message": 4,
+              "seat": 0
+            },
+            {
+              "character": 1,
+              "message": 4,
+              "seat": 1
+            }
+          ],
+          "damage": [
+            1822,
+            1826
+          ],
+          "enemy_magic_defense": 50,
+          "input_sha256": "fb7916bf208c457c5c90ceb9244e5cb90afc3fb287a972bc37b5276b45832f3f",
+          "level": 53,
+          "magic": 64,
+          "output_sha256": "fb7916bf208c457c5c90ceb9244e5cb90afc3fb287a972bc37b5276b45832f3f",
+          "receipt_sha256": "4d56a7abea7c164d3672ae888f6477130b8012872151032659957b8b2010e297",
+          "schala_after": {
+            "hp": 780,
+            "level": 53,
+            "mp": 95,
+            "stats": {
+              "evade": 32,
+              "hit": 22,
+              "magic": 64,
+              "magic_defense": 88,
+              "power": 15,
+              "speed": 10,
+              "stamina": 38
+            },
+            "xp_left": 5
+          },
+          "schala_before": {
+            "hp": 780,
+            "level": 53,
+            "mp": 95,
+            "stats": {
+              "evade": 32,
+              "hit": 22,
+              "magic": 64,
+              "magic_defense": 88,
+              "power": 15,
+              "speed": 10,
+              "stamina": 38
+            },
+            "xp_left": 5
+          },
+          "spell": "Dreamfall",
+          "trace_sha256": "eac19d306f1ce7f83bef7cb355621861a27c976785a1d77b25bda9e43e696174",
+          "uninitialized_reads": 30
+        }
+      },
+      "start": "53",
+      "xp_needed": {
+        "0": 10,
+        "1": 22,
+        "7": 5
+      }
+    },
+    "exact": {
+      "after": "save",
+      "casts": "87",
+      "rom": "g1",
+      "runs": {
+        "ones": {
+          "banners": [
+            {
+              "character": 7,
+              "message": 4,
+              "seat": 2
+            }
+          ],
+          "damage": [
+            1822,
+            1826
+          ],
+          "enemy_magic_defense": 50,
+          "input_sha256": "bb9f10e77309ee7833b76e807952941b5d13b132a89512a9c286901f165757a5",
+          "level": 53,
+          "magic": 64,
+          "output_sha256": "fb2005f8efd3628f48e05a92cbf6ce62a6604fbf5d42a457283677cfb20f7e4e",
+          "receipt_sha256": "9db4b4810272169756ece63491b8198c7bfdcf6442972fc6ebb39264883198ae",
+          "schala_after": {
+            "hp": 795,
+            "level": 54,
+            "mp": 96,
+            "stats": {
+              "evade": 32,
+              "hit": 22,
+              "magic": 65,
+              "magic_defense": 89,
+              "power": 15,
+              "speed": 10,
+              "stamina": 39
+            },
+            "xp_left": 16270
+          },
+          "schala_before": {
+            "hp": 780,
+            "level": 53,
+            "mp": 95,
+            "stats": {
+              "evade": 32,
+              "hit": 22,
+              "magic": 64,
+              "magic_defense": 88,
+              "power": 15,
+              "speed": 10,
+              "stamina": 38
+            },
+            "xp_left": 22
+          },
+          "spell": "Dreamfall",
+          "trace_sha256": "58d5bdd27ccb9bd06cea322e46847d992d6380cfb3dd0ad4fe556c6fb433037b",
+          "uninitialized_reads": 30
+        },
+        "zeros": {
+          "banners": [
+            {
+              "character": 7,
+              "message": 4,
+              "seat": 2
+            }
+          ],
+          "damage": [
+            1822,
+            1826
+          ],
+          "enemy_magic_defense": 50,
+          "input_sha256": "bb9f10e77309ee7833b76e807952941b5d13b132a89512a9c286901f165757a5",
+          "level": 53,
+          "magic": 64,
+          "output_sha256": "c3cd8088cb928347fc90d3e3bead0900d8ac4e40de6be01a2bb8350b7e6071ee",
+          "receipt_sha256": "fc54234f245c18604c1896522ec9bf1c09fe992720ce5310db099ba81d5139f2",
+          "schala_after": {
+            "hp": 795,
+            "level": 54,
+            "mp": 96,
+            "stats": {
+              "evade": 32,
+              "hit": 22,
+              "magic": 65,
+              "magic_defense": 89,
+              "power": 15,
+              "speed": 10,
+              "stamina": 39
+            },
+            "xp_left": 16270
+          },
+          "schala_before": {
+            "hp": 780,
+            "level": 53,
+            "mp": 95,
+            "stats": {
+              "evade": 32,
+              "hit": 22,
+              "magic": 64,
+              "magic_defense": 88,
+              "power": 15,
+              "speed": 10,
+              "stamina": 38
+            },
+            "xp_left": 22
+          },
+          "spell": "Dreamfall",
+          "trace_sha256": "58d5bdd27ccb9bd06cea322e46847d992d6380cfb3dd0ad4fe556c6fb433037b",
+          "uninitialized_reads": 30
+        }
+      },
+      "start": "53",
+      "xp_needed": {
+        "7": 22
+      }
+    },
+    "learn": {
+      "after": "",
+      "casts": "85",
+      "rom": "g1",
+      "runs": {
+        "ones": {
+          "banners": [
+            {
+              "character": 7,
+              "message": 4,
+              "seat": 2
+            },
+            {
+              "character": 7,
+              "message": 5,
+              "seat": 2
+            }
+          ],
+          "damage": [
+            1200,
+            1204
+          ],
+          "enemy_magic_defense": 50,
+          "input_sha256": "f672f37f1a9cc56491b067bf8bb71ec58b42ff268d3190d7cc4990faf216280b",
+          "level": 53,
+          "magic": 64,
+          "output_sha256": "f672f37f1a9cc56491b067bf8bb71ec58b42ff268d3190d7cc4990faf216280b",
+          "receipt_sha256": "8b055b2f1f1d2d5b4e8990e8a38d809069123d622525ec9beff13cdac13c5d01",
+          "schala_after": {
+            "hp": 795,
+            "level": 54,
+            "mp": 96,
+            "stats": {
+              "evade": 32,
+              "hit": 22,
+              "magic": 65,
+              "magic_defense": 89,
+              "power": 15,
+              "speed": 10,
+              "stamina": 39
+            },
+            "xp_left": 16270
+          },
+          "schala_before": {
+            "hp": 780,
+            "level": 53,
+            "mp": 95,
+            "stats": {
+              "evade": 32,
+              "hit": 22,
+              "magic": 64,
+              "magic_defense": 88,
+              "power": 15,
+              "speed": 10,
+              "stamina": 38
+            },
+            "xp_left": 22
+          },
+          "spell": "Dream Mist",
+          "trace_sha256": "6a99edbe45cbd49a90972b84a9c4d0446d0901791c2d73455475afb2ebc319cb",
+          "uninitialized_reads": 30
+        },
+        "zeros": {
+          "banners": [
+            {
+              "character": 7,
+              "message": 4,
+              "seat": 2
+            },
+            {
+              "character": 7,
+              "message": 5,
+              "seat": 2
+            }
+          ],
+          "damage": [
+            1200,
+            1204
+          ],
+          "enemy_magic_defense": 50,
+          "input_sha256": "f672f37f1a9cc56491b067bf8bb71ec58b42ff268d3190d7cc4990faf216280b",
+          "level": 53,
+          "magic": 64,
+          "output_sha256": "f672f37f1a9cc56491b067bf8bb71ec58b42ff268d3190d7cc4990faf216280b",
+          "receipt_sha256": "b794da5e2d4ccc2db0d6b6e7d9056013bd23308d1d18fc83a59f6481052e069e",
+          "schala_after": {
+            "hp": 795,
+            "level": 54,
+            "mp": 96,
+            "stats": {
+              "evade": 32,
+              "hit": 22,
+              "magic": 65,
+              "magic_defense": 89,
+              "power": 15,
+              "speed": 10,
+              "stamina": 39
+            },
+            "xp_left": 16270
+          },
+          "schala_before": {
+            "hp": 780,
+            "level": 53,
+            "mp": 95,
+            "stats": {
+              "evade": 32,
+              "hit": 22,
+              "magic": 64,
+              "magic_defense": 88,
+              "power": 15,
+              "speed": 10,
+              "stamina": 38
+            },
+            "xp_left": 22
+          },
+          "spell": "Dream Mist",
+          "trace_sha256": "6a99edbe45cbd49a90972b84a9c4d0446d0901791c2d73455475afb2ebc319cb",
+          "uninitialized_reads": 30
+        }
+      },
+      "start": "53",
+      "xp_needed": {
+        "7": 22
+      }
+    },
+    "old_save": {
+      "after": "",
+      "casts": "87",
+      "rom": "g1",
+      "runs": {
+        "ones": {
+          "banners": [
+            {
+              "character": 7,
+              "message": 4,
+              "seat": 2
+            }
+          ],
+          "damage": [
+            1264,
+            1264
+          ],
+          "enemy_magic_defense": 50,
+          "input_sha256": "415815f36573f4afab41e51fa10d6de55f6e3a292f1bb6bab56917776f1c2cb8",
+          "level": 53,
+          "magic": 28,
+          "output_sha256": "415815f36573f4afab41e51fa10d6de55f6e3a292f1bb6bab56917776f1c2cb8",
+          "receipt_sha256": "017c2eb9f7061ea7a573f48693ed0318933c4125506bb86dc160f1f30e17a572",
+          "schala_after": {
+            "hp": 984,
+            "level": 54,
+            "mp": 94,
+            "stats": {
+              "evade": 31,
+              "hit": 23,
+              "magic": 62,
+              "magic_defense": 81,
+              "power": 27,
+              "speed": 16,
+              "stamina": 42
+            },
+            "xp_left": 16270
+          },
+          "schala_before": {
+            "hp": 969,
+            "level": 53,
+            "mp": 93,
+            "stats": {
+              "evade": 27,
+              "hit": 23,
+              "magic": 28,
+              "magic_defense": 85,
+              "power": 86,
+              "speed": 16,
+              "stamina": 93
+            },
+            "xp_left": 22
+          },
+          "spell": "Dreamfall",
+          "trace_sha256": "3883515fc77a038cc04758d6e0227f3592bc1fdb9dcdfb57b9ea0a3ba8683201",
+          "uninitialized_reads": 30
+        },
+        "zeros": {
+          "banners": [
+            {
+              "character": 7,
+              "message": 4,
+              "seat": 2
+            }
+          ],
+          "damage": [
+            1264,
+            1264
+          ],
+          "enemy_magic_defense": 50,
+          "input_sha256": "415815f36573f4afab41e51fa10d6de55f6e3a292f1bb6bab56917776f1c2cb8",
+          "level": 53,
+          "magic": 28,
+          "output_sha256": "415815f36573f4afab41e51fa10d6de55f6e3a292f1bb6bab56917776f1c2cb8",
+          "receipt_sha256": "8a6fbc0427e9fb492ad7443baffda6ffd0bab7e8f7413cc52429cedf02640e0c",
+          "schala_after": {
+            "hp": 984,
+            "level": 54,
+            "mp": 94,
+            "stats": {
+              "evade": 31,
+              "hit": 23,
+              "magic": 62,
+              "magic_defense": 81,
+              "power": 27,
+              "speed": 16,
+              "stamina": 42
+            },
+            "xp_left": 16270
+          },
+          "schala_before": {
+            "hp": 969,
+            "level": 53,
+            "mp": 93,
+            "stats": {
+              "evade": 27,
+              "hit": 23,
+              "magic": 28,
+              "magic_defense": 85,
+              "power": 86,
+              "speed": 16,
+              "stamina": 93
+            },
+            "xp_left": 22
+          },
+          "spell": "Dreamfall",
+          "trace_sha256": "3883515fc77a038cc04758d6e0227f3592bc1fdb9dcdfb57b9ea0a3ba8683201",
+          "uninitialized_reads": 30
+        }
+      },
+      "start": "donor",
+      "xp_needed": {
+        "7": 22
+      }
+    },
+    "party": {
+      "after": "",
+      "casts": "87",
+      "rom": "g1",
+      "runs": {
+        "ones": {
+          "banners": [
+            {
+              "character": 0,
+              "message": 4,
+              "seat": 0
+            },
+            {
+              "character": 1,
+              "message": 4,
+              "seat": 1
+            },
+            {
+              "character": 7,
+              "message": 4,
+              "seat": 2
+            }
+          ],
+          "damage": [
+            1822,
+            1826
+          ],
+          "enemy_magic_defense": 50,
+          "input_sha256": "fb7916bf208c457c5c90ceb9244e5cb90afc3fb287a972bc37b5276b45832f3f",
+          "level": 53,
+          "magic": 64,
+          "output_sha256": "fb7916bf208c457c5c90ceb9244e5cb90afc3fb287a972bc37b5276b45832f3f",
+          "receipt_sha256": "eb839bc6e0b279340d1068111e673b233a08288ce0f5918481643f4f6454e59d",
+          "schala_after": {
+            "hp": 795,
+            "level": 54,
+            "mp": 96,
+            "stats": {
+              "evade": 32,
+              "hit": 22,
+              "magic": 65,
+              "magic_defense": 89,
+              "power": 15,
+              "speed": 10,
+              "stamina": 39
+            },
+            "xp_left": 16253
+          },
+          "schala_before": {
+            "hp": 780,
+            "level": 53,
+            "mp": 95,
+            "stats": {
+              "evade": 32,
+              "hit": 22,
+              "magic": 64,
+              "magic_defense": 88,
+              "power": 15,
+              "speed": 10,
+              "stamina": 38
+            },
+            "xp_left": 5
+          },
+          "spell": "Dreamfall",
+          "trace_sha256": "42c39037b65b9fbb7ff72f3726a14c1d29143fa55ef49334e121335e79fa83cc",
+          "uninitialized_reads": 30
+        },
+        "zeros": {
+          "banners": [
+            {
+              "character": 0,
+              "message": 4,
+              "seat": 0
+            },
+            {
+              "character": 1,
+              "message": 4,
+              "seat": 1
+            },
+            {
+              "character": 7,
+              "message": 4,
+              "seat": 2
+            }
+          ],
+          "damage": [
+            1822,
+            1826
+          ],
+          "enemy_magic_defense": 50,
+          "input_sha256": "fb7916bf208c457c5c90ceb9244e5cb90afc3fb287a972bc37b5276b45832f3f",
+          "level": 53,
+          "magic": 64,
+          "output_sha256": "fb7916bf208c457c5c90ceb9244e5cb90afc3fb287a972bc37b5276b45832f3f",
+          "receipt_sha256": "baffe4a3c560b8337372c959462413bc81ab34c8cfa4f9ed7e55dd2dcbffeee5",
+          "schala_after": {
+            "hp": 795,
+            "level": 54,
+            "mp": 96,
+            "stats": {
+              "evade": 32,
+              "hit": 22,
+              "magic": 65,
+              "magic_defense": 89,
+              "power": 15,
+              "speed": 10,
+              "stamina": 39
+            },
+            "xp_left": 16253
+          },
+          "schala_before": {
+            "hp": 780,
+            "level": 53,
+            "mp": 95,
+            "stats": {
+              "evade": 32,
+              "hit": 22,
+              "magic": 64,
+              "magic_defense": 88,
+              "power": 15,
+              "speed": 10,
+              "stamina": 38
+            },
+            "xp_left": 5
+          },
+          "spell": "Dreamfall",
+          "trace_sha256": "42c39037b65b9fbb7ff72f3726a14c1d29143fa55ef49334e121335e79fa83cc",
+          "uninitialized_reads": 30
+        }
+      },
+      "start": "53",
+      "xp_needed": {
+        "0": 10,
+        "1": 22,
+        "7": 5
+      }
+    },
+    "short": {
+      "after": "",
+      "casts": "87",
+      "rom": "g1",
+      "runs": {
+        "ones": {
+          "banners": [],
+          "damage": [
+            1822,
+            1826
+          ],
+          "enemy_magic_defense": 50,
+          "input_sha256": "57f3605235bab70530965932d79f2b2d1af48640793f9b13ae766fe38c611c78",
+          "level": 53,
+          "magic": 64,
+          "output_sha256": "57f3605235bab70530965932d79f2b2d1af48640793f9b13ae766fe38c611c78",
+          "receipt_sha256": "c73b2b42236c3a41343a56e9151d8ed792827815bdc15dad03b31d8fc470b68a",
+          "schala_after": {
+            "hp": 780,
+            "level": 53,
+            "mp": 95,
+            "stats": {
+              "evade": 32,
+              "hit": 22,
+              "magic": 64,
+              "magic_defense": 88,
+              "power": 15,
+              "speed": 10,
+              "stamina": 38
+            },
+            "xp_left": 1
+          },
+          "schala_before": {
+            "hp": 780,
+            "level": 53,
+            "mp": 95,
+            "stats": {
+              "evade": 32,
+              "hit": 22,
+              "magic": 64,
+              "magic_defense": 88,
+              "power": 15,
+              "speed": 10,
+              "stamina": 38
+            },
+            "xp_left": 23
+          },
+          "spell": "Dreamfall",
+          "trace_sha256": "d3dc8121e95f58d52feb67ae09e642db9bf5e7a3cfc7ed026b720deeded52d31",
+          "uninitialized_reads": 30
+        },
+        "zeros": {
+          "banners": [],
+          "damage": [
+            1822,
+            1826
+          ],
+          "enemy_magic_defense": 50,
+          "input_sha256": "57f3605235bab70530965932d79f2b2d1af48640793f9b13ae766fe38c611c78",
+          "level": 53,
+          "magic": 64,
+          "output_sha256": "57f3605235bab70530965932d79f2b2d1af48640793f9b13ae766fe38c611c78",
+          "receipt_sha256": "c308bd07a73041ac65b5a47d62836eacea9d89f0a0e367a0647525b2a5dad401",
+          "schala_after": {
+            "hp": 780,
+            "level": 53,
+            "mp": 95,
+            "stats": {
+              "evade": 32,
+              "hit": 22,
+              "magic": 64,
+              "magic_defense": 88,
+              "power": 15,
+              "speed": 10,
+              "stamina": 38
+            },
+            "xp_left": 1
+          },
+          "schala_before": {
+            "hp": 780,
+            "level": 53,
+            "mp": 95,
+            "stats": {
+              "evade": 32,
+              "hit": 22,
+              "magic": 64,
+              "magic_defense": 88,
+              "power": 15,
+              "speed": 10,
+              "stamina": 38
+            },
+            "xp_left": 23
+          },
+          "spell": "Dreamfall",
+          "trace_sha256": "d3dc8121e95f58d52feb67ae09e642db9bf5e7a3cfc7ed026b720deeded52d31",
+          "uninitialized_reads": 30
+        }
+      },
+      "start": "53",
+      "xp_needed": {
+        "7": 23
+      }
+    },
+    "status": {
+      "after": "status",
+      "casts": "87",
+      "rom": "g1",
+      "runs": {
+        "ones": {
+          "attack": 142,
+          "defense": 157,
+          "hp": 795,
+          "input_sha256": "fb2005f8efd3628f48e05a92cbf6ce62a6604fbf5d42a457283677cfb20f7e4e",
+          "level": 54,
+          "magic": 65,
+          "output_sha256": "fb2005f8efd3628f48e05a92cbf6ce62a6604fbf5d42a457283677cfb20f7e4e",
+          "receipt_sha256": "7e7cb44e4a2eef828e5d7da3e1bf8eb472eaf4af54e166d16e583610091f0aa7",
+          "trace_sha256": "df0cc5ae16a2d8489ea3de0a55542735cd295cb9e6a53b791a68cff0551a3a3b",
+          "uninitialized_reads": 29,
+          "xp_left": 16270
+        },
+        "zeros": {
+          "attack": 142,
+          "defense": 157,
+          "hp": 795,
+          "input_sha256": "c3cd8088cb928347fc90d3e3bead0900d8ac4e40de6be01a2bb8350b7e6071ee",
+          "level": 54,
+          "magic": 65,
+          "output_sha256": "c3cd8088cb928347fc90d3e3bead0900d8ac4e40de6be01a2bb8350b7e6071ee",
+          "receipt_sha256": "98f62ad6ffd7e66f50a9b5ffda35d02d870dcff175a6279fa443264890add80a",
+          "trace_sha256": "df0cc5ae16a2d8489ea3de0a55542735cd295cb9e6a53b791a68cff0551a3a3b",
+          "uninitialized_reads": 29,
+          "xp_left": 16270
+        }
+      },
+      "start": "exact",
+      "xp_needed": {}
+    }
+  },
+  "emulator_sha256": {
+    "Mesen": "ae43f1438282aaaff90a009aa8ada648bc5d631b070656285d7de9cbff513b41"
+  },
+  "evidence_level": "verified-runtime",
+  "growth_row_sha256": "7537779d7d8fe80552316f95a668de09902397402970094e69db368c61072537",
+  "limits": "Prepared levels, stats and XP. One encounter and one party order. No multi-level award, reserve XP for Schala, inn, equipment change or release compatibility tested.",
+  "mesen_version": "2.1.1",
+  "prepared_sha256": {
+    "bracket": "e949bfb8750dc4255ee4c5de27a654f84ee67efb9a0b09f4996b39ab3a1ec714",
+    "cap": "5942eb6b4f8662ebc6c1ce3d9f593990493541b97716bec1994ce499bbef39d5",
+    "control": "fb7916bf208c457c5c90ceb9244e5cb90afc3fb287a972bc37b5276b45832f3f",
+    "exact": "bb9f10e77309ee7833b76e807952941b5d13b132a89512a9c286901f165757a5",
+    "learn": "f672f37f1a9cc56491b067bf8bb71ec58b42ff268d3190d7cc4990faf216280b",
+    "old_save": "415815f36573f4afab41e51fa10d6de55f6e3a292f1bb6bab56917776f1c2cb8",
+    "party": "fb7916bf208c457c5c90ceb9244e5cb90afc3fb287a972bc37b5276b45832f3f",
+    "short": "57f3605235bab70530965932d79f2b2d1af48640793f9b13ae766fe38c611c78"
+  },
+  "reproduce": "docs/pc07_level_up_v1.md",
+  "roms": {
+    "g1": "8e7b75f9847d360ec28c840807a3089fd4da2bd2e5e8c75f60fb53160691994d",
+    "p2": "9ae413f65c657aec1c1b0a18f72dc9849c873cbed712f904d5d25d9907b7f8ab"
+  },
+  "schema": "pc07_level_up_v1",
+  "scope": "Ten controller-driven cases on private diagnostics, each from a fresh emulator process and repeated with power-on RAM filled with $00 and with $FF.",
+  "source_sha256": {
+    "epoch_mesen_runtime.py": "ebe53c36092f092292800e5c07a147438446d8d8d7f41ec89dc19dffeaf0629b",
+    "inspect_ct_srm.py": "29ac0d38cb314410fbe2d6021cc8181bda82a49f0d75d7adf8080b04776f6e67",
+    "pc07_dream_cast.lua": "5d1e88819db68ff8864985e364159edc014c4ed0a2f662b078c27aedc2bd0dca",
+    "pc07_dream_cast.py": "34a28bd177edda79d100beb022c226de87ab3f0ee6cca7dd655496f449857810",
+    "pc07_level_up.lua": "18ee221821eaa5a3649864862e2fdf07d5859652c9bb7f6f66b290beec590b64",
+    "pc07_level_up.py": "75c0081d0f3c762efb8b8123cd7f5221f53e3cb934c1aff17db74c57cb4a0c04",
+    "pc07_mastery.py": "7708a978b02464e444124ac166a7285923402ce166135f37e246f12be59aedbc",
+    "schala_progression.py": "e867d2d427d29ecd4fcc55734cd725dd5c05a4c650d40158d7e5dc379026d0d9",
+    "schala_sidecar.py": "b0b90239cc933c731ad8b5364a8115afa3b4a2f4ac2eaae4fd2323c0bdb0e0ef",
+    "schala_sidecar_v2.py": "d9d359261610137bc52c1ed99404fed8265f645f7b39860979881884fef58c24"
+  }
+}

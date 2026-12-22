@@ -1,5 +1,38 @@
 # Project Epoch current handoff
 
+## Level-ups on g1
+
+**Verified-runtime.** [Schala levels up](pc07_level_up_v1.md) on g1, a guarded private
+derivative of p2. Her own growth row and a 366-byte routine sit in named expanded storage.
+The retail XP path is back and the battle banner prints her name. Twenty sessions cover ten
+cases on two power-on RAM patterns, including a save, a fresh load and her status page. See
+the [report](../references/pc07_level_up_v1.json).
+
+g1 is `private/test_runs/pc07_growth_g1/diagnostic.sfc`, SHA-256
+`8e7b75f9847d360ec28c840807a3089fd4da2bd2e5e8c75f60fb53160691994d`. p2 is unchanged and stays
+the parent. Build on g1 from here.
+
+Schala now uses the authored caster stats instead of a copy of Crono's. Her Dream Techs
+needed no rebalancing: they share Magus's power bytes, and her level + Magic falls between
+Lucca's and his. The game does not assign these stats by itself yet. The tests start from
+prepared saves, and `tools/pc07_level_up.py convert` updates a p2 battery.
+
+**Next: healing.** Event commands `$F8–$FA` restore the party through loops at `$C28D05` and
+`$C28D45` that stop at `$2830`, so they skip Schala. Confirm it in the game with an event
+that heals the party, then extend both loops to her record only when `$2830` holds ID 7. The
+two loops must not touch the original Tech block at `$2CA0`.
+
+Then, in rough order:
+
+- Reserve XP. The scan at `$C1F9EB` stops before character 7.
+- The equipment page's left panel, which still calls her Wings.
+- The save card, which lists only Crono and Marle.
+- A victory pose, and Reverie's circle, which opens around Schala even when the erased
+  enemy stands outside it.
+
+Private sessions are in `private/research/level_up_v1/a/`, with the sources used in `src/`,
+a converted save in `saves/` and screenshots in `review/`. The public download is unchanged.
+
 ## Dream Tech casts on p2
 
 **Verified-runtime.** [Schala cast Silk Veil, Dream Mist, Reverie and Dreamfall](pc07_dream_casts_v1.md)
@@ -13,16 +46,7 @@ the one-poll save delay from the mastery tests are now
 [explained](pc07_dream_casts_v1.md#why-mesens-warnings-and-timing-vary). They come from
 retail code reading RAM that Mesen fills with random bytes.
 
-**Next: a level-up.** p2 withholds XP from Schala whenever an award would reach her next
-level (`XpGate`, hooked at `$C1F9B1`), because the retail growth tables have only seven
-rows. Give PC07 her own row in named expanded storage, using the
-[authored growth data](schala_progression_foundation_v0.md). Then win a fight that
-crosses a level, save, reload and compare. Her current p2 stats still come from a donor
-record, so decide first whether level 53 keeps those numbers or moves to the authored
-curve.
-
-After that, the save card. It lists only Crono and Marle. One design question is also
-open: Reverie draws its circle around Schala even when the erased enemy stands outside it.
+The level-up this section asked for is done. See [above](#level-ups-on-g1).
 
 Private sessions are in `private/research/dream_cast_v1/a/`, with a review sheet in
 `review/dream_casts_review.png` and the RAM experiment in `ram/`. The public download is

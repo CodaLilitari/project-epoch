@@ -3,7 +3,7 @@
 Status: active engineering guide  
 Selected eighth character: Schala  
 Target logical playable ID: `$07`  
-Last updated: 2026-12-21
+Last updated: 2026-12-22
 
 Start with [CURRENT_HANDOFF.md](CURRENT_HANDOFF.md). For chronological
 handoff, read [DEVELOPER_LOG.md](DEVELOPER_LOG.md). For
@@ -16,7 +16,7 @@ a genuine eighth playable character. Update it whenever a ROM fact is proved,
 an architectural decision changes, a builder emits a new artifact, or an
 emulator checkpoint is completed.
 
-## Current diagnostic status, December 21
+## Current diagnostic status, December 22
 
 Schala now occupies logical PC `$07` on selected diagnostic routes. She keeps a
 separate record. The original seven characters retain their own records, and
@@ -30,14 +30,14 @@ for the change in evidence since the October 3 design notes.
 | [October 20 preview](epoch_development_release_2026_10_20.md) | The public inspection package predates the Dream Tech learning work. Its Tech tab can display Epoch's name for Schala. |
 | [Private p2 mastery tests](pc07_dream_mastery_v1.md) | Four separate thresholds, controller-driven wins, in-game saves and fresh loads. The final menu offered eight Techs. A further win left Schala at 1,401 TP. |
 | [Private p2 cast tests](pc07_dream_casts_v1.md) | Silk Veil, Dream Mist, Reverie and Dreamfall cast after fresh loads, including three in one battle, 19 and 20 MP, and a save followed by a reload. |
+| [Private g1 level-up tests](pc07_level_up_v1.md) | Schala levels up with her own growth row and caster stats, alone and with the party, at a growth bracket, at level 99, and through a save and fresh load. |
 
 ### Next test
 
-Give PC07 a level-up. p2 withholds XP whenever an award would reach her next
-level, because the retail growth tables have seven rows. Install her
-[authored growth row](schala_progression_foundation_v0.md) in named expanded
-storage, win a fight that crosses a level, then save and reload. Recheck the
-seven original records, the original Tech block and the vehicle name.
+Heal PC07 with the party. Event commands `$F8–$FA` restore HP and MP through
+loops at `$C28D05` and `$C28D45` that stop at `$2830`, where her record starts.
+Confirm the gap with a healing event, extend both loops only when `$2830`
+holds ID 7, and recheck the seven original records and the original Tech block.
 
 ### Reading the earlier design notes
 

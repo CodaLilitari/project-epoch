@@ -3,6 +3,9 @@
 Status: original authoring data and deterministic overlay format complete;
 runtime binding gated  
 Last updated: 2026-07-25  
+Update, 2026-12-22: the HP, MP and stat growth below is installed and
+[tested in battle](pc07_level_up_v1.md) on the private g1 diagnostic. The level
+policy, loadout and basic action are not.  
 Logical playable identity: `$07`
 
 ## Result

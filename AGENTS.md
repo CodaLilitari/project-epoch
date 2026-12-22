@@ -488,7 +488,8 @@ These are separate namespaces. Never conflate them.
   mask is high-bit-first (`$E0` for the three recruitment techs). Do not emit
   a full record or install the overlay until record bytes `$01/$02`,
   experience/current-stat initialization, growth/TP readers, equipment null
-  translation, save/load, and balance replays are resolved.
+  translation, save/load, and balance replays are resolved. The private g1
+  diagnostic installs only the 23 growth bytes, not the overlay.
 - Vanilla has exactly seven `$50` initialization records. The normal `$280`
   seed is seven records plus the `$50` compatibility span, while the
   attract/demo path loops over eight destinations using only seven HP/MP
@@ -605,10 +606,13 @@ These are separate namespaces. Never conflate them.
 
 [Dream Tech mastery on the private p2 diagnostic](docs/pc07_dream_mastery_v1.md)
 is verified for four independent prepared starts, and
-[all four of those Techs cast](docs/pc07_dream_casts_v1.md) after fresh loads. The next
-step is a level-up for PC07. Use the [current handoff](docs/CURRENT_HANDOFF.md) and
-the [mastery](references/pc07_dream_mastery_v1.json) and
-[cast](references/pc07_dream_casts_v1.json) reports. This evidence does not
+[all four of those Techs cast](docs/pc07_dream_casts_v1.md) after fresh loads.
+[PC07 levels up](docs/pc07_level_up_v1.md) on g1, a guarded private derivative of p2 with
+only her growth numbers installed. The next step is healing events, which skip her record.
+Use the [current handoff](docs/CURRENT_HANDOFF.md) and
+the [mastery](references/pc07_dream_mastery_v1.json),
+[cast](references/pc07_dream_casts_v1.json) and
+[level-up](references/pc07_level_up_v1.json) reports. This evidence does not
 promote a production hook, change the public download or authorize a ROM
 write. The earlier design gates below retain their historical scope.
 

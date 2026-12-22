@@ -2730,3 +2730,25 @@ from Mesen's random power-on RAM and retail code that reads it. New traces shoul
 
 The two entries above are headed December 10. Their commits and session files are from
 December 20. Next, give PC07 a growth row and test a level-up.
+
+## 2026-12-22 | Schala levels up on g1
+
+**Verified-runtime** in 20 isolated Mesen 2.1.1 sessions on Linux x64, by Red (Claude).
+g1 is a guarded private derivative of p2 with 405 changed bytes. Its write-intent and
+complete-diff audits passed before the image was written. Schala wins XP through the
+retail path, grows from her own 23-byte row and gets her own level-up banner. The
+[test page](pc07_level_up_v1.md) has the cases, stats and limits.
+
+She now uses the caster stats authored in July. Andrei left the choice open, and these fit
+the design: at level 53 her level + Magic is 117, between Lucca's 113 and Magus's 121. Her
+Dream Techs share Magus's power bytes, so none were rebalanced.
+
+The [report](../references/pc07_level_up_v1.json) has SHA-256
+`6bd612a63c54ef7844ca4b5e377fb16f89408b6a450ad8e8b846dbffa459d102`.
+Twenty new offline tests passed. The parity audit found 2,058 level steps identical between
+the retail routine and hers when both use the original characters' rows. A Linux build of
+Asar 1.91 reproduced the six earlier Dream and Prism modules byte for byte, so private
+builds no longer need Windows.
+
+Reading the retail code for this turned up a gap: healing events stop before Schala's
+record. That is the next step. No release artifact changed.

@@ -1412,6 +1412,18 @@ def audit_pc07_menu_hp_color_v1_images(manifest, source, target):
 
 
 
+def validate_pc07_growth_v1_manifest(manifest):
+    """Private PC07 level-up routine, growth row and battle-message name."""
+    from pc07_growth_contract_v1 import validate_manifest
+    return validate_manifest(manifest)
+
+
+def audit_pc07_growth_v1_images(manifest, source, target):
+    """Three exact code sites and two named allocations with complete coverage."""
+    from pc07_growth_contract_v1 import audit_images
+    return audit_images(manifest, source, target)
+
+
 def validate_epoch_development_bps_export_v1_manifest(manifest):
     """Export one pinned diagnostic snapshot; no new image or production grant."""
     from epoch_development_bps_export_contract_v1 import validate_manifest

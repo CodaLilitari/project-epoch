@@ -36,6 +36,12 @@ cleanup held through three casts in one fight and through a save and reload.
 [Cast results](docs/pc07_dream_casts_v1.md) and
 [evidence](references/pc07_dream_casts_v1.json).
 
+She levels up too. A new private build gives her a growth row and caster stats of her own,
+in place of the copy of Crono's she was tested with. Her level + Magic now falls between
+Lucca's and Magus's, and Dreamfall deals about 1,820 to each Imp Ace at level 53.
+[Level-up results](docs/pc07_level_up_v1.md) and
+[evidence](references/pc07_level_up_v1.json).
+
 ## Development preview — 2026-10-20
 
 **In development — not yet truly playable.** This is an experimental inspection
