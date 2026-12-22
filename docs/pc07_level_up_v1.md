@@ -145,6 +145,6 @@ Still open, all inherited from p2:
 
 - Schala earns no XP in reserve. The scan at `$C1F9EB` stops before character 7.
 - Healing events skip her on g1. [h1 fixes this](pc07_party_heal_v1.md).
-- The equipment page still calls her Wings.
+- The equipment page still calls her Wings. [m1 fixes this](pc07_menus_v1.md).
 - She stands still while Crono and Marle celebrate a win. [v1 fixes this](pc07_victory_v1.md).
 - The save card lists only Crono and Marle.

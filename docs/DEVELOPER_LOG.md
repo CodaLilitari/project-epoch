@@ -2787,3 +2787,26 @@ Seven new offline tests passed. New runtime tests can share `tools/pc07_session.
 
 The old project folders on `C:` and `E:` were retired. Every file was compared with `D:` byte
 for byte immediately before it was removed.
+
+## 2026-12-22 | Every menu page works with Schala on m1
+
+**Verified-runtime** in 56 isolated Mesen 2.1.1 sessions on Linux x64, by Red (Claude). This began
+as the "Wings" label in the Item and equipment panels. Visiting every page turned up three crashes
+in the private builds and one save that silently wrote nothing. The [test page](pc07_menus_v1.md)
+has the cases, causes and limits.
+
+m1 changes 818 bytes of v1. Schala uses a ninth sprite slot that the menus animate and never fill,
+and borrows the colours of someone who cannot be on screen with her. Pages without her are
+identical to v1. Dual and Triple lists are pixel-identical to the original game's.
+
+The [report](../references/pc07_menus_v1.json) has SHA-256
+`9cfcc2e0a6455bcb87e0ca376bc73fda0d0c6c1feec92a77fd9475f35107ad09`.
+Twelve new offline tests passed, and an interpreter checked 768 parties of one to eight.
+
+Two faults are worth remembering. The Tech cost hook from the Dream Tech build assumed an 8-bit
+accumulator, and the Dual and Triple pages arrive with 16. The first draft of m1 crashed when a
+pick was cancelled, because retail code branches into the middle of the older exchange hook. Both
+were found by pressing random buttons, which is now part of the test. Every branch target in the
+public disassembly was checked against the changed bytes, and none falls inside them any more.
+
+Next, save and load any party formation. No release artifact changed.

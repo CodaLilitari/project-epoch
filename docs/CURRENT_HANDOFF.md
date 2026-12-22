@@ -4,6 +4,40 @@ The project moved to `D:\CHRONO TRIGGER` on 2026-12-22. The old `C:` and `E:` ha
 there in one checkout with `private/` beside it. The old copies were removed, each file only after
 it matched `D:` byte for byte.
 
+## Menus on m1
+
+**Verified-runtime.** [Every menu page works with Schala in the party](pc07_menus_v1.md). She has
+her name and small sprite everywhere. m1 also fixes three crashes that p2, g1, h1 and v1 still
+have, so do not play on those:
+
+- opening any Dual or Triple Tech list, with anyone selected
+- moving the cursor to her on the menu's Exchange page
+- entering a shop with all eight characters
+
+The menu no longer lets Crono and Marle swap places, because the next save then wrote nothing. See
+the [report](../references/pc07_menus_v1.json).
+
+m1 is `private/test_runs/pc07_menus_m1/diagnostic.sfc`, SHA-256
+`7daed9ff22e9d88e3f416f22798e8943b5a1efc7ff3e2d7ab176bb223af4fb66`. Build on m1 from here. It
+changes 818 bytes of v1. Private sessions are in `private/research/menu_name_v1/a/`, with the
+working scripts in `src/`.
+
+**Next, in rough order:**
+
+- Any party formation. The exchange, save and load code accept only the full party with Crono
+  first, Marle second and Schala third or in reserve. The
+  [developer guide](schala_eighth_character_developer_guide.md#next-test) names the three places.
+- Reserve XP. The scan at `$C1F9EB` stops before character 7.
+- A kneeling pose. At low HP the menus ask for animation `$12`, and she only has an idle frame
+  there. The others kneel.
+- The save card, which lists only Crono and Marle.
+- Reverie's circle, which opens around Schala even when the erased enemy stands outside it.
+- Her own equipment, and then a place in the shop's row of characters.
+
+`tools/pc07_menus.py` can press random buttons for a minute and check that the menu still opens.
+That is how the Tech list crash turned up, and a crash in the first draft of m1. Use it on
+anything that touches the menus.
+
 ## Victory on v1
 
 **Verified-runtime.** [Schala has a victory pose](pc07_victory_v1.md): one turn, then hands
@@ -12,18 +46,8 @@ gesture on the party exchange screen when she is picked. See the
 [report](../references/pc07_victory_v1.json).
 
 v1 is `private/test_runs/pc07_victory_v1/diagnostic.sfc`, SHA-256
-`4dd69e7f9e94b085c12261b75cbadd9feeb9fcbbde3706126ec7099cfdf937a7`. Build on v1 from here. A
+`4dd69e7f9e94b085c12261b75cbadd9feeb9fcbbde3706126ec7099cfdf937a7`. It is m1's parent. A
 curtsy is kept as the alternate patch `victory_curtsy`, built from the same parent.
-
-**Next, in rough order:**
-
-- The left panel of the Item and equipment pages, which calls her Wings. The name buffer at
-  `$9AE0` is filled from `$2C23 + 6 × ID` by `$C28839`, and the panel text at `$FFC82B` prints
-  five letters of it and then a space.
-- Her small sprite, which the Item page leaves out.
-- Reserve XP. The scan at `$C1F9EB` stops before character 7.
-- The save card, which lists only Crono and Marle.
-- Reverie's circle, which opens around Schala even when the erased enemy stands outside it.
 
 New runtime tests can use `tools/pc07_session.py` to play and recheck a session.
 

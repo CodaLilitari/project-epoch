@@ -51,6 +51,11 @@ When a battle is won she now turns, brings her hands together and closes her eye
 of standing still. [Victory results](docs/pc07_victory_v1.md) and
 [evidence](references/pc07_victory_v1.json).
 
+She now has her name and small sprite on every menu page. The same build fixes three crashes in
+the earlier private ones: opening a Dual or Triple Tech list, selecting her on the menu's
+Exchange page, and entering a shop with all eight characters.
+[Menu results](docs/pc07_menus_v1.md) and [evidence](references/pc07_menus_v1.json).
+
 ## Development preview — 2026-10-20
 
 **In development — not yet truly playable.** This is an experimental inspection

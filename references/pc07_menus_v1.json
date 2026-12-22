@@ -1,0 +1,576 @@
+{
+  "battery_sha256": "babe2f1e0131d3aee4cd578ea896cca84c0be3ba51ad70ab6342f7aae73d70a3",
+  "cases": {
+    "again": {
+      "battery": "saved",
+      "rom": "m1",
+      "runs": {
+        "ones": {
+          "pages": 2,
+          "receipt_sha256": "c01faddea60a363cc848fb1d5da94e61ddec9067f2a3468cc54ae75d766177d5",
+          "she_is_drawn": 1,
+          "uninitialized_reads": 29
+        },
+        "zeros": {
+          "pages": 2,
+          "receipt_sha256": "1a5300499c18435514fe904a8ff2a2f4b588c09604be2c63e15e3fa3e8e93b65",
+          "she_is_drawn": 1,
+          "uninitialized_reads": 29
+        }
+      }
+    },
+    "combos": {
+      "battery": "ready",
+      "rom": "m1",
+      "runs": {
+        "ones": {
+          "pages": 11,
+          "receipt_sha256": "02103c7f36c12d31041de711d64cee771574ec64ab6a674f7cdd15049db7232e",
+          "same_as_retail": 4,
+          "she_is_drawn": 5,
+          "uninitialized_reads": 29,
+          "v1_hangs": {
+            "at": "aura",
+            "black": false
+          }
+        },
+        "zeros": {
+          "pages": 11,
+          "receipt_sha256": "e97bccf7f8bf234a923e8e04dc0a40347fe8bac5bbd97849d2236bb6a59c8e05",
+          "same_as_retail": 4,
+          "she_is_drawn": 5,
+          "uninitialized_reads": 29,
+          "v1_hangs": {
+            "at": "aura",
+            "black": false
+          }
+        }
+      }
+    },
+    "combos_retail": {
+      "battery": "retail",
+      "rom": "retail",
+      "runs": {
+        "ones": {
+          "receipt_sha256": "a4f9c3bf1cf15268e2a9d1a0712a051fb8eb9d896bd5d17da3909fe02352afd4",
+          "uninitialized_reads": 29
+        },
+        "zeros": {
+          "receipt_sha256": "eac545ac132488c2370f5b08946aeb002085d837bc03905a0e8e577892da1cb2",
+          "uninitialized_reads": 29
+        }
+      }
+    },
+    "combos_v1": {
+      "battery": "ready",
+      "rom": "v1",
+      "runs": {
+        "ones": {
+          "receipt_sha256": "1d22e1e541410a6afa0af96a8e0a7e9c8526d1d76f468afc9ab40ee7fafa3539",
+          "uninitialized_reads": 29
+        },
+        "zeros": {
+          "receipt_sha256": "049bdfd4f48109a42c2a06e1d0b4eacc27ee403e5d35f086077f26ba0172d358",
+          "uninitialized_reads": 29
+        }
+      }
+    },
+    "exchange": {
+      "battery": "ready",
+      "rom": "m1",
+      "runs": {
+        "ones": {
+          "identical": 0,
+          "pages": 2,
+          "receipt_sha256": "65c5cd1e4eeacbaae1a55952f2ed30a3ef50b248d588fe2deed93ed278a050d0",
+          "she_is_drawn": 8,
+          "uninitialized_reads": 29,
+          "v1_hangs": {
+            "at": "schala",
+            "black": false
+          }
+        },
+        "zeros": {
+          "identical": 0,
+          "pages": 2,
+          "receipt_sha256": "91f7431f8cbc858e64ac3dab910bb1849d1c2faa4a71af8749f3a349bb24c288",
+          "she_is_drawn": 8,
+          "uninitialized_reads": 29,
+          "v1_hangs": {
+            "at": "schala",
+            "black": false
+          }
+        }
+      }
+    },
+    "exchange_v1": {
+      "battery": "ready",
+      "rom": "v1",
+      "runs": {
+        "ones": {
+          "receipt_sha256": "0ef3327b11da2fa53dc5901328c9fabf68f401dd3eecc052deb15b3ee6be16e7",
+          "uninitialized_reads": 357
+        },
+        "zeros": {
+          "receipt_sha256": "05ec8b6b65029561f3f748f142cde3f56331f14b77dfa14e5c436282195037c5",
+          "uninitialized_reads": 357
+        }
+      }
+    },
+    "heal": {
+      "battery": "hurt",
+      "rom": "m1",
+      "runs": {
+        "ones": {
+          "hp": [
+            40,
+            90,
+            780
+          ],
+          "identical": 3,
+          "pages": 8,
+          "receipt_sha256": "3a2492be14dc89371dc98f3120e0aba6de58cdbfd36d381ed3b40a971ce80f32",
+          "she_is_drawn": 5,
+          "uninitialized_reads": 29
+        },
+        "zeros": {
+          "hp": [
+            40,
+            90,
+            780
+          ],
+          "identical": 3,
+          "pages": 8,
+          "receipt_sha256": "f5fe8d358de5350cab70ef5914e0b8cb208f87a2e40965cf30e1c39ae37d143e",
+          "she_is_drawn": 5,
+          "uninitialized_reads": 29
+        }
+      }
+    },
+    "heal_v1": {
+      "battery": "hurt",
+      "rom": "v1",
+      "runs": {
+        "ones": {
+          "receipt_sha256": "801bc3d86ae31dfe49adba1061da4e74dbf1f73d0a405b7bf726a78ff3e42a08",
+          "uninitialized_reads": 29
+        },
+        "zeros": {
+          "receipt_sha256": "fcc774426d12fcbd6aa0add67e44b589ba7e2b48893e7746b1e0bb12b40a4250",
+          "uninitialized_reads": 29
+        }
+      }
+    },
+    "random1": {
+      "battery": "ready",
+      "rom": "m1",
+      "runs": {
+        "ones": {
+          "pages": 6,
+          "presses": 144,
+          "receipt_sha256": "5451578f56ae995757842407d860496b245b9e4bb8afb9f45ce24e51d6dc9903",
+          "she_is_drawn": 0,
+          "uninitialized_reads": 29
+        },
+        "zeros": {
+          "pages": 6,
+          "presses": 144,
+          "receipt_sha256": "85f500ae535485512ac21952d8ae20616f17487b11afadff2b55af2814bef691",
+          "she_is_drawn": 0,
+          "uninitialized_reads": 29
+        }
+      }
+    },
+    "random2": {
+      "battery": "ready",
+      "rom": "m1",
+      "runs": {
+        "ones": {
+          "pages": 6,
+          "presses": 146,
+          "receipt_sha256": "b3727ef10bb304e35013d7b2036ae532fd58ea96a2f93ca239c3eb69722eff60",
+          "she_is_drawn": 0,
+          "uninitialized_reads": 29
+        },
+        "zeros": {
+          "pages": 6,
+          "presses": 146,
+          "receipt_sha256": "e8b5a1d1fa5d010b779148f4360a26bfb09e30539c0e179a4849596587c4a39f",
+          "she_is_drawn": 0,
+          "uninitialized_reads": 29
+        }
+      }
+    },
+    "random3": {
+      "battery": "ready",
+      "rom": "m1",
+      "runs": {
+        "ones": {
+          "pages": 6,
+          "presses": 149,
+          "receipt_sha256": "ae54ccd5aafaeb4700ba2aadbd7fc98a12e56a6c418d35933ab367fa2fac52fc",
+          "she_is_drawn": 0,
+          "uninitialized_reads": 29
+        },
+        "zeros": {
+          "pages": 6,
+          "presses": 149,
+          "receipt_sha256": "3076dacaf616d371b6c34d425733328d345eeecbb6e8b8905917c13e9a738203",
+          "she_is_drawn": 0,
+          "uninitialized_reads": 29
+        }
+      }
+    },
+    "random4": {
+      "battery": "ready",
+      "rom": "m1",
+      "runs": {
+        "ones": {
+          "pages": 6,
+          "presses": 147,
+          "receipt_sha256": "eaffe2ec8999ab751a05567c60c4fc899d4497d82db90919fbfd0c1e0d417a22",
+          "she_is_drawn": 1,
+          "uninitialized_reads": 29
+        },
+        "zeros": {
+          "pages": 6,
+          "presses": 147,
+          "receipt_sha256": "8542ec32f5bdb1a42cb988dc88de369f27db32de931bfcbe24c1bc535e43c33d",
+          "she_is_drawn": 1,
+          "uninitialized_reads": 29
+        }
+      }
+    },
+    "random5": {
+      "battery": "ready",
+      "rom": "m1",
+      "runs": {
+        "ones": {
+          "pages": 6,
+          "presses": 147,
+          "receipt_sha256": "e03dce62c9a270ea2a971bf40e7a1656c66f39d3fe5aee1f648202ad3eb88666",
+          "she_is_drawn": 0,
+          "uninitialized_reads": 29
+        },
+        "zeros": {
+          "pages": 6,
+          "presses": 147,
+          "receipt_sha256": "1e4fce1dc09db9e4e274ee1019ac79e9b9885a13659586f09959a2e6e154f2c9",
+          "she_is_drawn": 0,
+          "uninitialized_reads": 29
+        }
+      }
+    },
+    "random6": {
+      "battery": "ready",
+      "rom": "m1",
+      "runs": {
+        "ones": {
+          "pages": 6,
+          "presses": 158,
+          "receipt_sha256": "b082118c3440f010170a2030429627f2dc64d9b41601d7d552e926903ad7aa6a",
+          "she_is_drawn": 0,
+          "uninitialized_reads": 29
+        },
+        "zeros": {
+          "pages": 6,
+          "presses": 158,
+          "receipt_sha256": "2a25555ab23fe00e70b6ed744ff4623ca85485517a9e1872133470fa7a3d8957",
+          "she_is_drawn": 0,
+          "uninitialized_reads": 29
+        }
+      }
+    },
+    "random7": {
+      "battery": "shop",
+      "rom": "m1",
+      "runs": {
+        "ones": {
+          "pages": 6,
+          "presses": 155,
+          "receipt_sha256": "0f53862d3e35e9f44ed646ade62b095bf69fbe9d67faa07626f9a2b73bf02cbf",
+          "she_is_drawn": 0,
+          "uninitialized_reads": 29
+        },
+        "zeros": {
+          "pages": 6,
+          "presses": 155,
+          "receipt_sha256": "c1a9eb8bdb711e1044a8d8d5e99f3f5a99eb1318ef19db387d3b5ff73d5f1667",
+          "she_is_drawn": 0,
+          "uninitialized_reads": 29
+        }
+      }
+    },
+    "random8": {
+      "battery": "shop",
+      "rom": "m1",
+      "runs": {
+        "ones": {
+          "pages": 6,
+          "presses": 159,
+          "receipt_sha256": "71660a03c6e384d260db55468f5e64ebb5be67032d8d9cfb026d5ffeb7812529",
+          "she_is_drawn": 2,
+          "uninitialized_reads": 29
+        },
+        "zeros": {
+          "pages": 6,
+          "presses": 159,
+          "receipt_sha256": "2a7b4346c3f4d73841031cf482beba7eb2c539740ca4c69a906f58dec7ff9655",
+          "she_is_drawn": 2,
+          "uninitialized_reads": 29
+        }
+      }
+    },
+    "reserve": {
+      "battery": "ready",
+      "rom": "m1",
+      "runs": {
+        "ones": {
+          "identical": 11,
+          "pages": 14,
+          "receipt_sha256": "78d9769b84ae9e86942638049fdebe18f4bb7fc2cc0da627e5f8b057dd383040",
+          "she_is_drawn": 7,
+          "uninitialized_reads": 35
+        },
+        "zeros": {
+          "identical": 11,
+          "pages": 14,
+          "receipt_sha256": "fe1d6ff4a9f087521c6a0fd1d957b699141619e3d74c56c7b87a9fff7fe278b8",
+          "she_is_drawn": 7,
+          "uninitialized_reads": 35
+        }
+      }
+    },
+    "reserve_v1": {
+      "battery": "ready",
+      "rom": "v1",
+      "runs": {
+        "ones": {
+          "receipt_sha256": "c87dbe6e139dfcec7851ced356e1171873a997f1940376fc8272f70ffbf28e39",
+          "uninitialized_reads": 35
+        },
+        "zeros": {
+          "receipt_sha256": "14830b4abf0cb1b6bbac360428008b1a65eb72e5edfe46f782a5ff4b840d1bf7",
+          "uninitialized_reads": 35
+        }
+      }
+    },
+    "shop": {
+      "battery": "shop",
+      "rom": "m1",
+      "runs": {
+        "ones": {
+          "pages": 6,
+          "receipt_sha256": "c43c497a61c80214dfdbbc9cdae2df9a99275b037e039c1bb4384fc7fd98e45f",
+          "she_is_drawn": 0,
+          "uninitialized_reads": 29,
+          "v1_hangs": {
+            "at": "shop",
+            "black": true
+          }
+        },
+        "zeros": {
+          "pages": 6,
+          "receipt_sha256": "6f335101802e7f9afe7623b87ff975a06b6d406c9244f3ad2f46b5f349649dc9",
+          "she_is_drawn": 0,
+          "uninitialized_reads": 29,
+          "v1_hangs": {
+            "at": "shop",
+            "black": true
+          }
+        }
+      }
+    },
+    "shop_v1": {
+      "battery": "shop",
+      "rom": "v1",
+      "runs": {
+        "ones": {
+          "receipt_sha256": "7ccea4579bb6c072ed8743843d8df8b5cfebac71aa80c8e3a36813a6a8a7fac8",
+          "uninitialized_reads": 29
+        },
+        "zeros": {
+          "receipt_sha256": "927e5b6568545a247f019e6639deb4615be981335ba7523dbdcdaba74e6010c4",
+          "uninitialized_reads": 29
+        }
+      }
+    },
+    "swap": {
+      "battery": "ready",
+      "rom": "m1",
+      "runs": {
+        "ones": {
+          "bytes_saved": 45,
+          "identical": 0,
+          "pages": 1,
+          "receipt_sha256": "9a5bb10d053fa6270806bc7bd0619da9da4485a44b2a21c9a02dfa26101cb99f",
+          "she_is_drawn": 2,
+          "uninitialized_reads": 29,
+          "v1_bytes_saved": 0
+        },
+        "zeros": {
+          "bytes_saved": 45,
+          "identical": 0,
+          "pages": 1,
+          "receipt_sha256": "29dd73fcd27ecbb445e339d1a9a00df6147a065e747fa0664f8fe6fdfc50aab1",
+          "she_is_drawn": 2,
+          "uninitialized_reads": 29,
+          "v1_bytes_saved": 0
+        }
+      }
+    },
+    "swap_v1": {
+      "battery": "ready",
+      "rom": "v1",
+      "runs": {
+        "ones": {
+          "receipt_sha256": "a056a781ba37df03e581f6db1142f573dfc7e1fd17b57b9c5938dd838c292da4",
+          "uninitialized_reads": 29
+        },
+        "zeros": {
+          "receipt_sha256": "da4e37575eb81b7f3004702830a788e628b41d229ef8969686cfea602e92d097",
+          "uninitialized_reads": 29
+        }
+      }
+    },
+    "tour": {
+      "battery": "ready",
+      "rom": "m1",
+      "runs": {
+        "ones": {
+          "identical": 12,
+          "pages": 22,
+          "receipt_sha256": "cd8750bb7c7d15d0abf9709573d0d9387547517dcd3678f1c05b6dc1ab0c8f19",
+          "she_is_drawn": 11,
+          "uninitialized_reads": 29
+        },
+        "zeros": {
+          "identical": 12,
+          "pages": 22,
+          "receipt_sha256": "5f7921b21e8b99067f21b5092b610917ef5e8815874d4df6cb3a81e875dc65f9",
+          "she_is_drawn": 11,
+          "uninitialized_reads": 29
+        }
+      }
+    },
+    "tour_v1": {
+      "battery": "ready",
+      "rom": "v1",
+      "runs": {
+        "ones": {
+          "receipt_sha256": "1133c0a3a1c77057f2aaea760c67c6e101c329ade5ff739063069419dab64a46",
+          "uninitialized_reads": 29
+        },
+        "zeros": {
+          "receipt_sha256": "672937bb10236d715e8df49801960a9510c929b43344fd9d44d04910e4269698",
+          "uninitialized_reads": 29
+        }
+      }
+    },
+    "without": {
+      "battery": "without",
+      "rom": "m1",
+      "runs": {
+        "ones": {
+          "identical": 16,
+          "pages": 16,
+          "receipt_sha256": "71417d70e059a6ab9e33d63e92ff95f168401d67b3e78192661c1e54d50228c7",
+          "she_is_drawn": 0,
+          "uninitialized_reads": 29
+        },
+        "zeros": {
+          "identical": 16,
+          "pages": 16,
+          "receipt_sha256": "9636359607229d201e3672eeb757366ffd5edafdb90a04b93ded23c30f3a9b05",
+          "she_is_drawn": 0,
+          "uninitialized_reads": 29
+        }
+      }
+    },
+    "without_v1": {
+      "battery": "without",
+      "rom": "v1",
+      "runs": {
+        "ones": {
+          "receipt_sha256": "606753960ed6408690b3c10163f0689dc511fe3712fc196ceca502db85ccd78f",
+          "uninitialized_reads": 29
+        },
+        "zeros": {
+          "receipt_sha256": "2685ab10ceaac3481e87c8668e808df6d1617e9b2f81f7fe52bba15ae981ec48",
+          "uninitialized_reads": 29
+        }
+      }
+    },
+    "world": {
+      "battery": "world",
+      "rom": "m1",
+      "runs": {
+        "ones": {
+          "identical": 6,
+          "pages": 8,
+          "receipt_sha256": "dca400c291d337b4fd820599e5c9be04892bca9d6fc33e5ffb97bef46bf4b461",
+          "she_is_drawn": 2,
+          "uninitialized_reads": 29
+        },
+        "zeros": {
+          "identical": 6,
+          "pages": 8,
+          "receipt_sha256": "7ea9dd0d6e40c5b599cdac96ca333e81c7c70bc22169605d83bec88cdeeea844",
+          "she_is_drawn": 2,
+          "uninitialized_reads": 29
+        }
+      }
+    },
+    "world_v1": {
+      "battery": "world",
+      "rom": "v1",
+      "runs": {
+        "ones": {
+          "receipt_sha256": "354e5629aea29a075e0794a7eb12751ca392dc52071a01c5adf4ef83e5da7d28",
+          "uninitialized_reads": 29
+        },
+        "zeros": {
+          "receipt_sha256": "66343513184c64a6422dcc5dac4524d9a75832cf334d7eb607c0175adf7a9d4b",
+          "uninitialized_reads": 29
+        }
+      }
+    }
+  },
+  "emulator_sha256": {
+    "Mesen": "ae43f1438282aaaff90a009aa8ada648bc5d631b070656285d7de9cbff513b41"
+  },
+  "evidence_level": "verified-runtime",
+  "limits": "The full party of eight, which is all that saves and loads so far. One shop. START was left out of the random buttons because it pauses the game.",
+  "mesen_version": "2.1.1",
+  "prepared_sha256": {
+    "hurt": "152c748adcf9f890a55384004ec05864d2851912fc631c78585c541d4c117124",
+    "ready": "b54bc4db8ee40facaa31a9aa6147e1bf1344f9e882fc60ed053f9f7547312fdf",
+    "retail": "1a52827e788bb840cbc39b722ee6aa07351ae9eba5e7e5b6328b0e7deddb1c89",
+    "shop": "20f5f2ba46357ba7cc077fe39e07986b67985a8ae59e0455dacc1324c97ad80f",
+    "without": "6b6c617026cdab720c751e21a5b2e33f65964666c6d6a3ea43f92cccd0e11743",
+    "world": "318af98b0a35ab99356ba7a729521acbfeeed10945f8523962dac15a756323da"
+  },
+  "reproduce": "docs/pc07_menus_v1.md",
+  "roms": {
+    "m1": "7daed9ff22e9d88e3f416f22798e8943b5a1efc7ff3e2d7ab176bb223af4fb66",
+    "retail": "06d1c2b06b716052c5596aaa0c2e5632a027fee1a9a28439e509f813c30829a9",
+    "v1": "4dd69e7f9e94b085c12261b75cbadd9feeb9fcbbde3706126ec7099cfdf937a7"
+  },
+  "schema": "pc07_menus_v1",
+  "scope": "Every page of the main menu, the full exchange page and one item shop, each beside the build before the fix, then eight minutes of random buttons. Fresh emulator processes, repeated with power-on RAM filled with $00 and with $FF.",
+  "source_sha256": {
+    "epoch_mesen_runtime.py": "ebe53c36092f092292800e5c07a147438446d8d8d7f41ec89dc19dffeaf0629b",
+    "mini65816.py": "b8c040e4656359f817799d3c7db42030e52737510954afae8f8f87821d860635",
+    "pc07_dream_cast.py": "34a28bd177edda79d100beb022c226de87ab3f0ee6cca7dd655496f449857810",
+    "pc07_level_up.py": "75c0081d0f3c762efb8b8123cd7f5221f53e3cb934c1aff17db74c57cb4a0c04",
+    "pc07_mastery.py": "7708a978b02464e444124ac166a7285923402ce166135f37e246f12be59aedbc",
+    "pc07_menus.lua": "b3caf1d595d34074eaf1ec9ab7ecd623cf87254d243675a79a6877cffe62de48",
+    "pc07_menus.py": "6bd69c685c253c0a5371321eb76708f0486a3149572b4cb88ff7e8e3d661d820",
+    "pc07_patch_menus_v1.py": "b4da6b6ec6b44dc1b3d869e987aafb7ad4e69f4d729a678978e2f59be5bcbf67",
+    "pc07_session.py": "7468c1b6c25eda4a7734e459dbe7a0e6fca030874d86c7f7266b99259fb548a8",
+    "pc07_victory.py": "53bc4910170f0dfabe2079d257c92b17194521ae825ba47f41ba563129f1bccf",
+    "schala_progression.py": "e867d2d427d29ecd4fcc55734cd725dd5c05a4c650d40158d7e5dc379026d0d9",
+    "schala_sidecar.py": "b0b90239cc933c731ad8b5364a8115afa3b4a2f4ac2eaae4fd2323c0bdb0e0ef",
+    "schala_sidecar_v2.py": "d9d359261610137bc52c1ed99404fed8265f645f7b39860979881884fef58c24"
+  }
+}

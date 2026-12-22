@@ -33,14 +33,26 @@ for the change in evidence since the October 3 design notes.
 | [Private g1 level-up tests](pc07_level_up_v1.md) | Schala levels up with her own growth row and caster stats, alone and with the party, at a growth bracket, at level 99, and through a save and fresh load. |
 | [Private h1 healing tests](pc07_party_heal_v1.md) | The healing light at the End of Time restores all eight characters. Shelters already did. |
 | [Private v1 victory tests](pc07_victory_v1.md) | Schala turns and brings her hands together when a battle is won, and repeats the gesture when she is picked on the exchange screen. |
+| [Private m1 menu tests](pc07_menus_v1.md) | Every main menu page, the full exchange page and a shop work with Schala in the party, compared with v1 and, for Dual and Triple Tech lists, with the original game. |
 
 ### Next test
 
-Name PC07 in the Item and equipment panels, which call her Wings. `$C28839`
-fills the name buffer at `$9AE0` from `$2C23 + 6 × ID`, and the panel text at
-`$FFC82B` prints five letters and a space. Print all six letters for ID 7,
-leave the vehicle name at `$2C4D` alone, and recheck every screen that draws
-the panel.
+Save and load any party formation. Three places accept only the full party with Crono first,
+Marle second and Schala third or in reserve: `PeExchangeAdmissionV1` in the
+[exchange core](../asm/pc07_party_exchange_core_v1.asm), the admission check at the end of the
+[loader](../asm/pc07_party_exchange_loader_v2.asm), and the
+[writer](../asm/pc07_party_exchange_writer_v2.asm). A save outside that rule is skipped, and a
+load leaves Schala out. When the rule changes, drop the matching refusal from `Swap` in
+[the menu code](../asm/pc07_menus_v1.asm).
+
+### Before hooking retail code
+
+Check whether anything branches into the bytes you replace. A jump's last byte is its bank, and
+the processor will run it. Two branches to `$C2C6DE` landed on the bank byte of the exchange
+hook at `$C2C6DB`. `$47` happened to be harmless there. `$4B` crashed the game.
+
+Give a hook the register widths of every path that reaches it. `$C2BC4D` runs with an 8-bit
+accumulator on the single Tech page and a 16-bit one on the Dual and Triple pages.
 
 ### Reading the earlier design notes
 

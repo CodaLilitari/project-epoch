@@ -17,7 +17,7 @@ from pc07_growth_contract_v1 import ASSEMBLERS, FILL
 from pc07_run_pose_write_contract_v1 import NPC_SPANS, SIZE, encoded, need, read_pin, resolve, sha
 
 SCHEMA = "project-epoch-private-pc07-patch-v1"
-NAMES = ("party_heal", "victory", "victory_curtsy")
+NAMES = ("party_heal", "victory", "victory_curtsy", "menus")
 CHECKSUMS = (("checksum-primary", 0xFFDC), ("checksum-mirror", 0x40FFDC))
 _ACTIVE = None
 
