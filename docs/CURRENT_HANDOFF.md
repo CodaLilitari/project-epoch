@@ -16,10 +16,13 @@ Small patches now share one builder, `tools/build_pc07_patch_v1.py`.
 
 **Next, in rough order:**
 
-- A victory pose. The engine plays animation `$0A` for each fighter: eight frame numbers and
-  eight durations, with a table per facing. Hers repeats the idle frame. All seven originals
-  spin through the four facings and then hold a signature pose. Andrei is choosing hers from
-  three mockups in `private/research/victory_v1/`.
+- A victory pose. The engine plays animation `$0A` for each fighter: eight frame numbers per
+  facing and eight shared durations. Hers repeats the idle frame. Lucca, Robo, Ayla and Magus
+  turn through the four facings and then hold a signature pose. Crono, Marle and Frog put their
+  weapons away first. Three private trials for her, on h1, won a real battle each: hands to
+  heart, a raised hand and a curtsy. Andrei is choosing. Everything is in
+  `private/research/victory_v1/`. Shops and the party exchange play the second half of the same
+  entry, so check those with the chosen build.
 - The left panel of the Item and equipment pages, which calls her Wings. The name buffer at
   `$9AE0` is filled from `$2C23 + 6 × ID` by `$C28839`, and the panel text at `$FFC82B` prints
   five letters of it and then a space.
